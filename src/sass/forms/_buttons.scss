@@ -1,0 +1,108 @@
+@use "../variables-site/colors" as *;
+
+button:not(.from_btn, .nav-trigger, .filter-reset-btn),
+input[type="button"],
+input[type="reset"],
+input[type="submit"], .comment-submit-btn {
+	color: #fff;
+	transition: all 0.3s ease-in-out;
+	cursor: pointer;
+	display: inline-block;
+	padding: 14px 24px;
+	height: auto;
+	background-color: $color__theme;
+	border: 2px solid $color__theme;
+	font-weight: 500;
+	font-size: 16px;
+
+	&:hover {
+		background-color: transparent;
+		color: $color__theme;
+		box-shadow: none;
+	}
+}
+
+.return-to-top {
+	position: fixed;
+	bottom: -30px;
+	right: 20px;
+	width: 42px;
+	height: 42px;
+	line-height: 42px;
+	text-align: center;
+	cursor: pointer;
+	z-index: 998;
+	border-radius: 50%;
+	opacity: 0;
+	transition: bottom 0.5s ease, opacity 0.5s ease;
+
+	&:before {
+		content: "";
+		position: absolute;
+		top: 0;
+		right: 0;
+		bottom: 0;
+		left: 0;
+		background: transparent;
+		opacity: 1;
+		display: block;
+		transform: scale(1);
+		border-radius: inherit;
+		transition: transform 0.5s ease, opacity 0.6s ease;
+	}
+
+	&:after {
+		content: "";
+		position: absolute;
+		top: 0;
+		right: 0;
+		bottom: 0;
+		left: 0;
+		display: block;
+		background: rgba(0, 0, 0, 0.25);
+		box-shadow: 0 0 0 0 transparent;
+		transform: scale(1);
+		transition: all 0.3s ease;
+		border-radius: inherit;
+	}
+
+	> i {
+		position: relative;
+		overflow: hidden;
+		font-size: 12px;
+		width: inherit;
+		height: inherit;
+		line-height: inherit;
+		display: block;
+		color: transparent;
+		text-shadow: 0 0 #fff, 0 50px #fff;
+		-webkit-transition: text-shadow 0.2s ease;
+		-moz-transition: text-shadow 0.2s ease;
+		transition: text-shadow 0.2s ease;
+		z-index: 1;
+	}
+
+	&:hover {
+		&:after {
+			transform: scale(1.07);
+			background: $color__theme;
+			box-shadow: 0 10px 20px 8px rgba($color__theme, 0.15);
+		}
+
+		.home-analytics & {
+			&:after {
+				background: $color__theme;
+				box-shadow: 0 10px 20px 8px rgba($color__theme, 0.15);
+			}
+		}
+
+		> i {
+			text-shadow: 0 -50px #fff, 0 0 #fff;
+		}
+	}
+
+	&.back-top {
+		bottom: 20px;
+		opacity: 1;
+	}
+}

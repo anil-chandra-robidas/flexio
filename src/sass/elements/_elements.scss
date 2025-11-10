@@ -1,0 +1,386 @@
+@use "sass:meta";
+@use "../variables-site/colors" as *;
+@use "../variables-site/typography" as *;
+
+html {
+	box-sizing: border-box;
+	margin-top: 0 !important;
+}
+
+:root {
+	scroll-behavior: auto;
+}
+
+*,
+*:before,
+*:after {
+	/* Inherit box-sizing to make it easier to change the property for components that leverage other behavior; see http://css-tricks.com/inheriting-box-sizing-probably-slightly-better-best-practice/ */
+	box-sizing: inherit;
+}
+
+a {
+	color: $color__heading;
+	text-decoration: none;
+}
+
+body {
+	font-family: $font__main;
+	background: $color__background-body;
+	position: relative;
+	font-size: $font__size-md;
+	color: $color__text-main;
+	font-weight: 400;
+	line-height: 26px;
+	max-width: 100vw;
+	overflow-x: hidden;
+
+
+	&.canvas-header {
+		padding-left: 400px;
+
+		@media(max-width: 1440px) {
+			padding-left: 300px;
+		}
+
+		@media(max-width: 992px) {
+			padding-left: 0;
+		}
+	}
+}
+
+hr {
+	background-color: $color__background-hr;
+	border: 0;
+	height: 1px;
+	margin-bottom: 1.5em;
+}
+
+img {
+	height: auto;
+	/* Make sure images are scaled correctly. */
+	max-width: 100%;
+	/* Adhere to container width. */
+}
+
+p {
+	margin-bottom: 1em;
+}
+
+.pr {
+	position: relative;
+}
+
+.no-scroll {
+	overflow: hidden;
+}
+
+
+
+.site-main {
+	min-height: 50vh;
+}
+
+body.admin-bar .header_transparent~.site-main,
+body.admin-bar .header_transparent~.page-header,
+body.admin-bar.post-type-archive-product .header_transparent~.content-area {
+	margin-top: 32px;
+}
+
+.position-default {
+	@media(max-width: 767px) {
+		position: static !important;
+	}
+}
+
+
+.bc-slider-pagination {
+	height: 40px;
+}
+
+.bc-portfolio-pagination {
+	margin: 45px auto 0;
+	width: max-content;
+}
+
+.swiper-container {
+	overflow: hidden;
+	position: relative;
+}
+
+.container-fluid {
+	max-width: 100%;
+	width: 100%;
+	padding-right: 40px;
+	padding-left: 40px;
+	margin: 0 auto;
+}
+
+@media (min-width: 1200px) {
+
+	.container,
+	.container-lg,
+	.container-md,
+	.container-sm,
+	.container-xl {
+		max-width: 1320px;
+	}
+}
+
+.elementor-section.elementor-section-boxed>.elementor-container {
+	max-width: 1170px;
+}
+
+@media (max-width: 1200px) {
+	.elementor-section.elementor-section-boxed>.elementor-container {
+		max-width: 960px !important;
+	}
+}
+
+@media (max-width: 991px) {
+	.elementor-section.elementor-section-boxed>.elementor-container {
+		max-width: 720px !important;
+	}
+}
+
+@media (max-width: 767px) {
+	.elementor-section.elementor-section-boxed>.elementor-container {
+		max-width: 540px !important;
+	}
+}
+
+@media (max-width: 576px) {
+	.elementor-section.elementor-section-boxed>.elementor-container {
+		max-width: 100% !important;
+	}
+}
+
+@media (min-width: 991px) {
+	.justify-content-lg-end {
+		justify-content: flex-end !important;
+	}
+}
+
+@media(max-width: 1024px) {
+	.nio-order-md {
+		order: 1;
+	}
+
+	.btn-responsive {
+		max-width: 70%;
+	}
+}
+
+@media(max-width: 767px) {
+	.btn-responsive {
+		max-width: 100%;
+		width: 100%;
+
+		.btn {
+			font-size: 1rem;
+		}
+	}
+}
+
+strong,
+b {
+	font-weight: 700;
+}
+
+figure {
+	margin: 1em 0;
+	/* Extra wide images within figure tags don't overflow the content area. */
+}
+
+.container-full {
+	max-width: 1670px;
+	width: 100%;
+	padding: 0 15px;
+	margin: 0 auto;
+}
+
+.extended-parallax {
+	position: absolute;
+}
+
+.height-max-content {
+	height: max-content;
+}
+
+.bc-image-order-2 {
+	order: 2;
+}
+
+
+#preloader {
+	position: fixed;
+	top: 0;
+	left: 0;
+	bottom: 0;
+	right: 0;
+	background-color: #fff;
+	z-index: 9999999;
+
+	.loading {
+		font-size: 84px;
+		font-weight: 700;
+		text-align: center;
+		width: 100%;
+		line-height: 1;
+
+		@media(max-width: 767px) {
+			font-size: 64px;
+		}
+
+		@media(max-width: 576px) {
+			font-size: 48px;
+		}
+
+		@media(max-width: 480px) {
+			font-size: 30px;
+		}
+
+
+		span {
+			position: relative;
+			color: rgba(#000, .2);
+			display: inline-block;
+
+			&::after {
+				position: absolute;
+				top: 0;
+				left: 0;
+				content: attr(data-text);
+				color: $color__heading;
+				opacity: 0;
+				transform: scale(1.5);
+				animation: loading 3s infinite;
+			}
+
+			@for $i from 1 through 6 {
+				&:nth-child(#{$i+1})::after {
+					animation-delay: #{$i*.1}s;
+				}
+			}
+		}
+	}
+}
+
+@keyframes loading {
+
+	0%,
+	75%,
+	100% {
+		transform: scale(1.5);
+		opacity: 0;
+	}
+
+	25%,
+	50% {
+		transform: scale(1);
+		opacity: 1;
+	}
+}
+
+
+.page-loading-wrapper {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	height: auto;
+	width: 100%;
+	-webkit-transform: translate(-50%, -50%);
+	-ms-transform: translate(-50%, -50%);
+	transform: translate(-50%, -50%);
+}
+
+
+.bc-parallax-layer {
+	width: max-content;
+
+}
+
+/* ------------- 
+// Custom Font Family Face
+---------------- */
+
+@font-face {
+	font-family: 'Satoshi-Regular';
+	src: url('../fonts/Satoshi-Regular.woff2') format('woff2'),
+		url('../fonts/Satoshi-Regular.woff') format('woff'),
+		url('../fonts/Satoshi-Regular.ttf') format('truetype');
+	font-weight: 400;
+	font-display: swap;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'Satoshi-Medium';
+	src: url('../fonts/Satoshi-Medium.woff2') format('woff2'),
+		url('../fonts/Satoshi-Medium.woff') format('woff'),
+		url('../fonts/Satoshi-Medium.ttf') format('truetype');
+	font-weight: 500;
+	font-display: swap;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'Satoshi-Bold';
+	src: url('../fonts/Satoshi-Bold.woff2') format('woff2'),
+		url('../fonts/Satoshi-Bold.woff') format('woff'),
+		url('../fonts/Satoshi-Bold.ttf') format('truetype');
+	font-weight: 700;
+	font-display: swap;
+	font-style: normal;
+}
+
+
+
+
+//@include meta.load-css("lists");
+@include meta.load-css("tables");
+@include meta.load-css("cursor");
+
+/*--------------------------------------------------------------
+## Cursor
+--------------------------------------------------------------*/
+@include meta.load-css("cursor");
+
+/*--------------------------------------------------------------
+## Button
+--------------------------------------------------------------*/
+@include meta.load-css("buttons");
+
+/*--------------------------------------------------------------
+## Animation
+--------------------------------------------------------------*/
+//@include meta.load-css("animation");
+
+/*--------------------------------------------------------------
+## Count Info
+--------------------------------------------------------------*/
+//@include meta.load-css("count-info");
+
+/*--------------------------------------------------------------
+## Counting
+--------------------------------------------------------------*/
+//@include meta.load-css("counting");
+
+/*--------------------------------------------------------------
+## Blog Post Grid
+--------------------------------------------------------------*/
+@include meta.load-css("blog-post-grid");
+
+/*--------------------------------------------------------------
+## 404 Page
+--------------------------------------------------------------*/
+@include meta.load-css("error");
+
+/*--------------------------------------------------------------
+## Comments
+--------------------------------------------------------------*/
+@include meta.load-css("comments");
+
+/*--------------------------------------------------------------
+## Footer
+--------------------------------------------------------------*/
+@include meta.load-css("footer");

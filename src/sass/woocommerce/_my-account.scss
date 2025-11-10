@@ -1,0 +1,424 @@
+@use "../variables-site/colors" as *;
+@use "../variables-site/typography" as *;
+@use "../variables-site/columns";
+
+.box-form-login {
+	padding: 50px;
+	border: 1px solid $color__border;
+	border-radius: 10px;
+}
+
+.rememberme-lost {
+	display: flex;
+	justify-content: space-between;
+	margin-bottom: 20px;
+}
+
+.woocommerce-privacy-policy-text {
+	p {
+		font-size: 15px;
+	}
+}
+
+.login,
+.register {
+	.button {
+		width: 100%;
+	}
+}
+
+.woocommerce-privacy-policy-text {
+	margin-bottom: 30px;
+}
+
+.woocommerce-form-login {
+	max-width: 500px;
+	margin: 0 auto;
+}
+
+.woocommerce-MyAccount-navigation {
+	max-width: 242px;
+
+	ul {
+		border: 1px solid $black-10;
+	}
+
+	@media(max-width: 767px) {
+		width: 100%;
+	}
+
+	ul {
+		margin: 0;
+		padding: 0;
+		list-style: none;
+		border-right: 1px solid $color__border;
+		overflow: hidden;
+		border-radius: 8px;
+
+		@media(max-width: 767px) {
+			border-right: 0;
+			border-bottom: 1px solid $color__border;
+		}
+
+		li {
+			display: block;
+
+			@media(max-width: 767px) {
+				display: block;
+			}
+
+			a {
+				position: relative;
+				color: $black-65;
+				font-size: 16px;
+				font-weight: 500;
+				display: block;
+				padding: 14px 16px 14px 42px;
+				letter-spacing: -0.16px;
+
+				&:before {
+					position: absolute;
+					left: 16px;
+					top: 50%;
+					transform: translateY(-50%);
+					font-family: 'feather' !important;
+					speak: none;
+					font-style: normal;
+					font-weight: normal;
+					font-variant: normal;
+					text-transform: none;
+					line-height: 1;
+					-webkit-font-smoothing: antialiased;
+				}
+			}
+
+			&.woocommerce-MyAccount-navigation-link--orders {
+				a {
+					&:before {
+						content: "\e9c9";
+					}
+				}
+			}
+
+			&.woocommerce-MyAccount-navigation-link--downloads {
+				a {
+					&:before {
+						content: "\e955";
+					}
+				}
+			}
+
+			&.woocommerce-MyAccount-navigation-link--edit-address {
+				a {
+					&:before {
+						content: "\e98c";
+					}
+				}
+			}
+
+			&.woocommerce-MyAccount-navigation-link--edit-account {
+				a {
+					&:before {
+						content: "\e9f4";
+					}
+				}
+			}
+
+			&.woocommerce-MyAccount-navigation-link--payment-methods {
+				a {
+					&:before {
+						content: "\e94e";
+					}
+				}
+			}
+
+			&.woocommerce-MyAccount-navigation-link--customer-logout {
+				a {
+					&:before {
+						content: "\e989";
+					}
+				}
+			}
+
+			&.is-active {
+				a {
+					background-color: $color__theme;
+					color: $color__white;
+				}
+			}
+
+			&:not(:last-child) {
+				a {
+					border-bottom: 1px solid $black-10;
+				}
+			}
+
+
+		}
+	}
+}
+
+.woocommerce-MyAccount-content {
+	flex: 2;
+	padding-left: 65px;
+	width: calc(100% - 242px) !important;
+
+	@media(max-width: 767px) {
+		padding-left: 0;
+		margin-top: 30px;
+	}
+
+	.woocommerce-notices-wrapper {
+		margin-bottom: 0;
+	}
+
+	p {
+		color: $black-65;
+		font-weight: 500;
+	}
+}
+
+.woocommerce-account .woocommerce-MyAccount-content .hello-customer {
+	font-size: 24px;
+	font-weight: 400;
+	color: $color__heading;
+
+	.not-admin {
+		font-size: 18px;
+	}
+
+	@media(max-width: 767px) {
+		font-size: 20px;
+
+		.not-admin {
+			font-size: 16px;
+		}
+	}
+}
+
+// Order History
+.woocommerce {
+	table {
+
+		thead {
+			th {
+				&:not(:last-child) {
+					border-right: 4px solid #E7E7E7;
+				}
+			}
+		}
+
+		tbody {
+			td {
+				border-left: 4px solid #E7E7E7;
+			}
+
+			td {
+				padding: 4px 24px !important;
+				font-size: 16px;
+				color: $black-65;
+
+				&:last-child {
+					//text-align: right;
+					font-weight: 600;
+					color: $color__heading;
+				}
+			}
+		}
+
+		&.my_account_orders {
+			border: 4px solid $black-10;
+			border-radius: 16px;
+
+			@media(columns.$mobile) {
+				border-width: 1px;
+			}
+		}
+
+		tbody>tr {
+			border-width: 4px 0 0 0;
+
+			@media(columns.$mobile) {
+				border-width: 1px 0 0 0;
+			}
+		}
+
+		&.my_account_orders {
+			.button {
+				font-size: 16px;
+				font-weight: 500;
+				color: $color__white;
+				background-color: $color__theme;
+				border-radius: 8px;
+			}
+		}
+	}
+
+	.woocommerce-info {
+		padding: 20px 30px 20px 50px;
+		background-color: #F1F6FE;
+		border-radius: 8px;
+		border-top: 3px solid $color__theme;
+	}
+
+	.woocommerce-error::before,
+	.woocommerce-info::before,
+	.woocommerce-message::before {
+		top: 19px;
+	}
+
+	.add_to_cart {
+		color: $color__white;
+		font-size: 16px;
+		font-weight: 600;
+		font-family: Inter, sans-serif;
+		display: inline-block !important;
+		padding: 12px 22px;
+		background: $color__theme;
+		border-radius: 8px !important;
+	}
+
+
+}
+
+.woocommerce-page .woocommerce-info .button {
+	font-size: 16px;
+	font-weight: 500;
+	color: $color__white;
+	background-color: $color__theme;
+	border-radius: 8px;
+	padding: 12px 24px;
+}
+
+
+
+.woocommerce table.shop_table {
+	border-collapse: collapse;
+}
+
+
+.woocommerce-Addresses {
+	display: flex;
+	//flex-wrap: wrap;
+	justify-content: space-between;
+	gap: 24px;
+	margin-top: 24px;
+	flex-direction: column;
+}
+
+.addresses {
+	.woocommerce-Address {
+		border: 1px solid $black-10;
+		padding: 42px 48px;
+		border-radius: 8px;
+		margin-bottom: 30px
+	}
+
+	.woocommerce-Address-title.title {
+		margin-bottom: 23px;
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+
+		&:after,
+		&:before {
+			display: none;
+		}
+
+		h2 {
+			font-size: 32px;
+			font-weight: 600;
+			color: $color__heading;
+			margin-bottom: 0;
+		}
+	}
+
+	a.edit {
+		font-size: $font__size-md;
+		font-weight: 500;
+		padding: 0;
+		color: $color__theme;
+		background-color: transparent;
+		border-radius: 4px;
+		display: inline-block;
+		line-height: 1;
+
+		&:hover {
+			background-color: transparent;
+		}
+	}
+}
+
+address {
+	color: $black-80;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 1.5;
+}
+
+.woocommerce-EditAccountForm {
+	p {
+		margin-bottom: 0;
+	}
+
+	legend {
+		font-size: 18px;
+		color: $color__heading;
+		font-weight: 600;
+	}
+
+}
+
+.woocommerce form .form-row {
+	margin-bottom: 0;
+}
+
+#account_display_name_description em {
+	color: $color__heading;
+}
+
+button.woocommerce-Button.button {
+	padding: 20px 26px;
+	border-radius: 8px;
+	font-weight: 600;
+	background-color: $color__theme;
+	color: $color__white;
+}
+
+.woocommerce form .show-password-input,
+.woocommerce-page form .show-password-input {
+	top: 37%;
+}
+
+
+// Account Details
+.woocommerce form .form-row-first,
+.woocommerce form .form-row-last,
+.woocommerce-page form .form-row-first,
+.woocommerce-page form .form-row-last {
+	width: 49%;
+}
+
+.woocommerce form .form-row label,
+.woocommerce-page form .form-row label {
+	font-size: 16px;
+	font-weight: 400;
+	color: $black-65;
+}
+
+
+.woocommerce .col2-set .col-1,
+.woocommerce-page .col2-set .col-1,
+.woocommerce .col2-set .col-2,
+.woocommerce-page .col2-set .col-2 {
+	float: none;
+	width: 100%;
+	margin-bottom: 0;
+}
+
+.woocommerce .col2-set::after,
+.woocommerce .col2-set::before,
+.woocommerce-page .col2-set::after,
+.woocommerce-page .col2-set::before {
+	display: none;
+}

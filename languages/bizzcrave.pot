@@ -1,0 +1,5087 @@
+# Copyright (C) 2025 ThemeCrave
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Saasiva 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/saasiva\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-11-04T09:10:49+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: _themename\n"
+
+#. Theme Name of the theme
+#: style.css
+msgid "Saasiva"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://saasiva.themecrave.com"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "Saasiva is a modern and responsive WordPress theme designed for creative portfolios, showcasing your work in a clean and elegant layout. Perfect for photographers, designers, and artists."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+#: template-parts/footer/partials/footer-copyright.php:39
+msgid "ThemeCrave"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://themecrave.com"
+msgstr ""
+
+#: 404.php:41
+#: includes/libs/framework/theme-options/options-file/error.php:58
+#: template-parts/page-header/page-header.php:74
+#: template-parts/page-header/page-header.php:106
+msgid "404 Error"
+msgstr ""
+
+#: 404.php:47
+msgid "Sorry, We couldn't find the page that you're looking for. Please check the address and try again."
+msgstr ""
+
+#: 404.php:55
+msgid "Back to the Homepage"
+msgstr ""
+
+#. translators: %s: post title
+#: comments.php:36
+msgctxt "comments title"
+msgid "<span class=\"number-comments\">1</span> Comment"
+msgstr ""
+
+#: comments.php:40
+#, php-format
+msgctxt "comments title"
+msgid "<span class=\"number-comments\">%1$s</span> Comments"
+msgid_plural "<span class=\"number-comments\">%1$s</span> Comments"
+msgstr[0] ""
+msgstr[1] ""
+
+#: comments.php:71
+msgid "Name *"
+msgstr ""
+
+#: comments.php:72
+msgid "Email *"
+msgstr ""
+
+#: comments.php:74
+msgid "Your Comment"
+msgstr ""
+
+#: comments.php:79
+msgid "Post Comment"
+msgstr ""
+
+#: functions.php:222
+#: includes/libs/framework/metabox/page-options.php:384
+#: includes/libs/framework/metabox/page-options.php:409
+#: includes/libs/framework/metabox/page-options.php:525
+#: includes/libs/framework/theme-options/options-file/blog.php:118
+#: includes/libs/framework/theme-options/options-file/error.php:28
+#: includes/libs/framework/theme-options/options-file/page-header.php:160
+msgid "Default"
+msgstr ""
+
+#. translators: used between list items, there is a space after the comma
+#: includes/classes/class-blog.php:69
+msgid " "
+msgstr ""
+
+#. translators: 1: list of categories.
+#: includes/classes/class-blog.php:72
+#, php-format
+msgid " %1$s"
+msgstr ""
+
+#: includes/classes/class-blog.php:165
+#: includes/libs/framework/theme-options/options-file/blog-single.php:230
+#: includes/libs/framework/theme-options/options-file/social-links.php:36
+msgid "Facebook"
+msgstr ""
+
+#: includes/classes/class-blog.php:173
+msgid "Instagram"
+msgstr ""
+
+#: includes/classes/class-blog.php:181
+#: includes/libs/framework/theme-options/options-file/blog-single.php:248
+msgid "LinkedIn"
+msgstr ""
+
+#: includes/classes/class-blog.php:189
+#: includes/libs/framework/theme-options/options-file/blog-single.php:257
+msgid "Pinterest"
+msgstr ""
+
+#: includes/classes/class-blog.php:198
+msgid "Youtube"
+msgstr ""
+
+#: includes/classes/class-blog.php:206
+msgid "X"
+msgstr ""
+
+#: includes/classes/class-blog.php:247
+msgid "Previous article"
+msgstr ""
+
+#: includes/classes/class-blog.php:261
+msgid "Next article"
+msgstr ""
+
+#: includes/classes/class-blog.php:356
+msgid "min read"
+msgstr ""
+
+#: includes/classes/class-blog.php:464
+msgctxt "Image Size Control"
+msgid "Full"
+msgstr ""
+
+#: includes/classes/class-config.php:29
+msgid "Ok"
+msgstr ""
+
+#: includes/classes/class-config.php:30
+msgid "Not Ok"
+msgstr ""
+
+#: includes/classes/class-config.php:33
+#: includes/classes/class-config.php:34
+msgid "Theme Panel"
+msgstr ""
+
+#: includes/classes/class-config.php:35
+#: includes/classes/class-config.php:96
+#: includes/libs/importer/class-merlin.php:772
+msgid "Welcome"
+msgstr ""
+
+#: includes/classes/class-config.php:36
+#: includes/classes/class-config.php:37
+#: includes/classes/class-config.php:97
+msgid "System Status"
+msgstr ""
+
+#: includes/classes/class-config.php:38
+#: includes/classes/class-config.php:100
+msgid "Pre Build"
+msgstr ""
+
+#: includes/classes/class-config.php:39
+msgid "Pre Build Website"
+msgstr ""
+
+#: includes/classes/class-config.php:40
+#: includes/classes/class-config.php:41
+#: includes/classes/class-config.php:101
+msgid "Active Theme"
+msgstr ""
+
+#: includes/classes/class-config.php:42
+msgid "Documentation"
+msgstr ""
+
+#: includes/classes/class-config.php:43
+msgid "Support Center"
+msgstr ""
+
+#: includes/classes/class-config.php:44
+#: includes/classes/class-config.php:45
+msgid "Theme Option"
+msgstr ""
+
+#: includes/classes/class-config.php:46
+#: includes/classes/class-config.php:47
+#: includes/classes/class-config.php:98
+#: includes/libs/importer/class-merlin.php:798
+msgid "Plugins"
+msgstr ""
+
+#: includes/classes/class-config.php:48
+msgid "Updates"
+msgstr ""
+
+#: includes/classes/class-config.php:49
+msgid "Update Theme"
+msgstr ""
+
+#: includes/classes/class-config.php:50
+#: includes/classes/class-config.php:51
+#: includes/classes/class-config.php:103
+msgid "Integration"
+msgstr ""
+
+#: includes/classes/class-config.php:52
+#: includes/classes/class-config.php:104
+#: includes/libs/framework/theme-options/options-file/blog.php:254
+#: includes/libs/framework/theme-options/options-file/footer.php:22
+#: includes/libs/framework/theme-options/options-file/header.php:23
+msgid "Settings"
+msgstr ""
+
+#: includes/classes/class-config.php:53
+msgid "Theme Settings"
+msgstr ""
+
+#: includes/classes/class-config.php:54
+#: includes/classes/class-config.php:105
+msgid "Unused Image"
+msgstr ""
+
+#: includes/classes/class-config.php:55
+msgid "Remove Unused Images"
+msgstr ""
+
+#: includes/classes/class-config.php:58
+msgid "WordPress Environment"
+msgstr ""
+
+#: includes/classes/class-config.php:59
+msgid "Home URL"
+msgstr ""
+
+#: includes/classes/class-config.php:60
+msgid "Site URL"
+msgstr ""
+
+#: includes/classes/class-config.php:61
+msgid "WP Version"
+msgstr ""
+
+#: includes/classes/class-config.php:62
+msgid "WP DB"
+msgstr ""
+
+#: includes/classes/class-config.php:63
+msgid "WP DB Prefix"
+msgstr ""
+
+#: includes/classes/class-config.php:64
+msgid "WP Multisite"
+msgstr ""
+
+#: includes/classes/class-config.php:65
+msgid "WP Memory Limit"
+msgstr ""
+
+#: includes/classes/class-config.php:66
+msgid "WP Memory Limit Status"
+msgstr ""
+
+#: includes/classes/class-config.php:67
+msgid "WP Debug"
+msgstr ""
+
+#: includes/classes/class-config.php:68
+msgid "MySQL Version"
+msgstr ""
+
+#: includes/classes/class-config.php:71
+msgid "PHP Configuration"
+msgstr ""
+
+#: includes/classes/class-config.php:72
+msgid "Server Software"
+msgstr ""
+
+#: includes/classes/class-config.php:73
+msgid "PHP Version"
+msgstr ""
+
+#: includes/classes/class-config.php:74
+msgid "Installed PHP Version"
+msgstr ""
+
+#: includes/classes/class-config.php:75
+msgid "PHP Post Maximum Size"
+msgstr ""
+
+#: includes/classes/class-config.php:76
+msgid "PHP Time Limit"
+msgstr ""
+
+#: includes/classes/class-config.php:77
+msgid "Maximum Execution Time Limit"
+msgstr ""
+
+#: includes/classes/class-config.php:78
+msgid "PHP Max Input Vars"
+msgstr ""
+
+#: includes/classes/class-config.php:79
+msgid "PHP Memory Limit"
+msgstr ""
+
+#: includes/classes/class-config.php:80
+msgid "PHP Upload Max Size"
+msgstr ""
+
+#: includes/classes/class-config.php:81
+msgid "PHP Extentions"
+msgstr ""
+
+#: includes/classes/class-config.php:82
+msgid "Mbstring"
+msgstr ""
+
+#: includes/classes/class-config.php:83
+msgid "GD library"
+msgstr ""
+
+#: includes/classes/class-config.php:84
+msgid "Curl"
+msgstr ""
+
+#: includes/classes/class-config.php:85
+msgid "Session"
+msgstr ""
+
+#: includes/classes/class-config.php:86
+msgid "URL Fopen"
+msgstr ""
+
+#: includes/classes/class-config.php:87
+msgid "SSL"
+msgstr ""
+
+#: includes/classes/class-config.php:90
+msgid "Theme Information"
+msgstr ""
+
+#: includes/classes/class-config.php:91
+msgid "Theme Name"
+msgstr ""
+
+#: includes/classes/class-config.php:92
+msgid "Theme Version"
+msgstr ""
+
+#: includes/classes/class-config.php:93
+msgid "Theme DB Version"
+msgstr ""
+
+#: includes/classes/class-config.php:99
+msgid "Theme Options"
+msgstr ""
+
+#: includes/classes/class-config.php:102
+#: includes/core/views/_plugins_view.php:212
+msgid "Update"
+msgstr ""
+
+#: includes/classes/class-config.php:108
+#, php-format
+msgid "Welcome to %s!"
+msgstr ""
+
+#: includes/classes/class-config.php:109
+#, php-format
+msgid "Thank you for purchasing %s. If you need help or have any suggestions, please contact us via Support Forum."
+msgstr ""
+
+#: includes/classes/class-helper.php:63
+msgid "Inherit"
+msgstr ""
+
+#: includes/classes/class-theme-support.php:131
+msgid "Primary Menu"
+msgstr ""
+
+#: includes/classes/class-theme-support.php:156
+msgid "Sidebar Main"
+msgstr ""
+
+#: includes/classes/class-theme-support.php:158
+msgid "Add widget here to appear it in sidebar."
+msgstr ""
+
+#: includes/classes/class-theme-support.php:169
+msgid "Footer Column 1"
+msgstr ""
+
+#: includes/classes/class-theme-support.php:173
+msgid "Footer Column 2"
+msgstr ""
+
+#: includes/classes/class-theme-support.php:177
+msgid "Footer Column 3"
+msgstr ""
+
+#: includes/classes/class-theme-support.php:181
+msgid "Footer Column 4"
+msgstr ""
+
+#: includes/classes/class-theme-support.php:185
+msgid "Footer Column 5"
+msgstr ""
+
+#: includes/classes/class-theme-support.php:194
+msgid "This area will display in footer like a column. Add widget here to appear it in footer column."
+msgstr ""
+
+#: includes/classes/class-theme-support.php:205
+msgid "Shop Products"
+msgstr ""
+
+#: includes/classes/class-theme-support.php:207
+msgid "Add widgets here to appear in your sidebar on shop page."
+msgstr ""
+
+#: includes/classes/class-utils.php:54
+msgid "Please select a sidebar from theme option (or) Leave empty to aply theme default."
+msgstr ""
+
+#: includes/classes/class-woocommerce-init.php:88
+#: includes/classes/class-woocommerce-init.php:276
+msgid "Shipping & Return"
+msgstr ""
+
+#: includes/classes/class-woocommerce-init.php:195
+msgid "Quantity:"
+msgstr ""
+
+#: includes/classes/class-woocommerce-init.php:230
+msgid "Estimated Delivery:"
+msgstr ""
+
+#: includes/classes/class-woocommerce-init.php:241
+msgid "Free Shipping & Returns:"
+msgstr ""
+
+#: includes/classes/theme-helper.php:33
+#: includes/classes/theme-helper.php:98
+msgid "Home"
+msgstr ""
+
+#: includes/classes/theme-helper.php:69
+#: includes/classes/theme-helper.php:72
+#: includes/classes/theme-helper.php:77
+#, php-format
+msgid "Archive for: %s"
+msgstr ""
+
+#: includes/classes/theme-helper.php:73
+msgctxt "monthly archives date format"
+msgid "F Y"
+msgstr ""
+
+#: includes/classes/theme-helper.php:78
+msgctxt "yearly archives date format"
+msgid "Y"
+msgstr ""
+
+#: includes/classes/theme-helper.php:81
+msgid "Archive for"
+msgstr ""
+
+#: includes/classes/theme-helper.php:84
+msgid "Blog Archives"
+msgstr ""
+
+#: includes/classes/theme-helper.php:87
+msgid "Search Results"
+msgstr ""
+
+#: includes/classes/theme-helper.php:90
+msgid "Travel"
+msgstr ""
+
+#: includes/classes/theme-helper.php:103
+#: includes/libs/framework/theme-options/options-file/blog.php:21
+#: template-parts/page-header/page-header.php:30
+#: template-parts/page-header/page-header.php:36
+#: template-parts/page-header/page-header.php:97
+msgid "Blog"
+msgstr ""
+
+#: includes/classes/walker-comment.php:38
+msgid "Pingback:"
+msgstr ""
+
+#: includes/classes/walker-comment.php:38
+msgid "(Edit)"
+msgstr ""
+
+#: includes/classes/walker-comment.php:59
+msgid "Edit"
+msgstr ""
+
+#: includes/classes/walker-comment.php:65
+msgid "Your comment is awaiting moderation."
+msgstr ""
+
+#: includes/classes/walker-comment.php:67
+msgid "Reply"
+msgstr ""
+
+#: includes/core/views/_plugins_view.php:102
+#: includes/libs/importer/class-merlin.php:1299
+#: includes/libs/updater/pluginupdater/view/_plugins_view.php:128
+msgid "Required"
+msgstr ""
+
+#: includes/core/views/_plugins_view.php:106
+#: includes/libs/updater/pluginupdater/view/_plugins_view.php:132
+msgid "Optional"
+msgstr ""
+
+#: includes/core/views/_plugins_view.php:167
+#: includes/libs/importer/loader.php:74
+#: includes/libs/importer/loader.php:75
+#: includes/libs/importer/loader.php:76
+#: includes/libs/updater/pluginupdater/view/_plugins_view.php:227
+msgid "Install"
+msgstr ""
+
+#: includes/core/views/_plugins_view.php:181
+#: includes/libs/framework/metabox/archive-template-option.php:180
+#: includes/libs/importer/loader.php:78
+#: includes/libs/updater/pluginupdater/view/_plugins_view.php:241
+msgid "Activate"
+msgstr ""
+
+#: includes/core/views/_plugins_view.php:193
+#: includes/libs/updater/pluginupdater/view/_plugins_view.php:255
+msgid "Deactivate"
+msgstr ""
+
+#: includes/customizer.php:21
+#: includes/libs/framework/theme-options/options-file/header.php:28
+msgid "Header Settings"
+msgstr ""
+
+#: includes/customizer.php:47
+msgid "Footer Settings"
+msgstr ""
+
+#: includes/customizer.php:48
+msgid "Manage your footer widget position sizes and Copyright information."
+msgstr ""
+
+#: includes/customizer.php:63
+msgid "Display on site"
+msgstr ""
+
+#: includes/customizer.php:73
+msgid "Set Widget Column"
+msgstr ""
+
+#: includes/libs/framework/metabox/archive-template-option.php:150
+msgid "Blog (All Archive)"
+msgstr ""
+
+#: includes/libs/framework/metabox/archive-template-option.php:151
+msgid "Author Archive"
+msgstr ""
+
+#: includes/libs/framework/metabox/archive-template-option.php:158
+msgid "Template Settings"
+msgstr ""
+
+#: includes/libs/framework/metabox/archive-template-option.php:165
+msgid "Archive Settings"
+msgstr ""
+
+#: includes/libs/framework/metabox/archive-template-option.php:172
+msgid "Select Taxonomy"
+msgstr ""
+
+#: includes/libs/framework/metabox/archive-template-option.php:173
+msgid "Select an option"
+msgstr ""
+
+#: includes/libs/framework/metabox/menu-options.php:29
+msgid "Mega Menu"
+msgstr ""
+
+#: includes/libs/framework/metabox/menu-options.php:30
+msgid "Select a mega menu profile for this menu item."
+msgstr ""
+
+#: includes/libs/framework/metabox/menu-options.php:31
+msgid "Select a mega menu profile"
+msgstr ""
+
+#: includes/libs/framework/metabox/menu-options.php:40
+msgid "Badge"
+msgstr ""
+
+#: includes/libs/framework/metabox/menu-options.php:41
+msgid "Enter a badge text for the menu item."
+msgstr ""
+
+#: includes/libs/framework/metabox/menu-options.php:42
+msgid "e.g. New"
+msgstr ""
+
+#: includes/libs/framework/metabox/menu-options.php:49
+msgid "Badge Color"
+msgstr ""
+
+#: includes/libs/framework/metabox/menu-options.php:50
+msgid "Select a color for the badge."
+msgstr ""
+
+#: includes/libs/framework/metabox/menu-options.php:59
+msgid "Counter Number"
+msgstr ""
+
+#: includes/libs/framework/metabox/menu-options.php:60
+msgid "Enter a counter number for the menu item."
+msgstr ""
+
+#: includes/libs/framework/metabox/menu-options.php:61
+msgid "e.g. 99"
+msgstr ""
+
+#: includes/libs/framework/metabox/menu-options.php:68
+#: includes/libs/framework/metabox/properties-area-taxonomy.php:25
+msgid "Icon Type"
+msgstr ""
+
+#: includes/libs/framework/metabox/menu-options.php:69
+msgid "Select the type of icon for the menu item."
+msgstr ""
+
+#: includes/libs/framework/metabox/menu-options.php:72
+#: includes/libs/framework/theme-options/options-file/error.php:49
+msgid "Image"
+msgstr ""
+
+#: includes/libs/framework/metabox/menu-options.php:73
+#: includes/libs/framework/metabox/menu-options.php:82
+#: includes/libs/framework/metabox/properties-area-taxonomy.php:36
+#: includes/libs/framework/metabox/team-options.php:52
+#: includes/libs/framework/theme-options/options-file/social-links.php:29
+msgid "Icon"
+msgstr ""
+
+#: includes/libs/framework/metabox/menu-options.php:83
+msgid "Upload an svg icon or image for the menu item."
+msgstr ""
+
+#: includes/libs/framework/metabox/menu-options.php:84
+msgid "Upload an icon or image"
+msgstr ""
+
+#: includes/libs/framework/metabox/menu-options.php:91
+msgid "Icons"
+msgstr ""
+
+#: includes/libs/framework/metabox/menu-options.php:92
+msgid "Select an icon for the menu item."
+msgstr ""
+
+#: includes/libs/framework/metabox/menu-options.php:101
+msgid "Icon Position"
+msgstr ""
+
+#: includes/libs/framework/metabox/menu-options.php:102
+msgid "Select the position of the icon."
+msgstr ""
+
+#: includes/libs/framework/metabox/menu-options.php:104
+msgid "Before"
+msgstr ""
+
+#: includes/libs/framework/metabox/menu-options.php:105
+msgid "After"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:16
+#: includes/libs/framework/theme-options/options-file/blog-single.php:140
+#: includes/libs/framework/theme-options/options-file/blog.php:388
+msgid "Meta Settings"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:26
+#: includes/libs/framework/theme-options/options-file/header.php:15
+msgid "Header"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:33
+#: includes/libs/framework/metabox/page-options.php:49
+#: includes/libs/framework/theme-options/options-file/header.php:43
+msgid "Header Style"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:34
+msgid "Yes"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:35
+msgid "No"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:41
+#: includes/libs/framework/theme-options/options-file/header.php:33
+msgid "Show/Hide Header"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:42
+#: includes/libs/framework/theme-options/options-file/header.php:34
+msgid "Show this option to display the header."
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:50
+#: includes/libs/framework/theme-options/options-file/header.php:44
+msgid "Select header style"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:52
+#: includes/libs/framework/theme-options/options-file/header.php:46
+msgid "Header Default"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:53
+#: includes/libs/framework/theme-options/options-file/header.php:47
+msgid "Header Canvas"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:61
+#: includes/libs/framework/theme-options/options-file/header.php:64
+msgid "Transparent Menu"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:69
+#: includes/libs/framework/theme-options/options-file/header.php:73
+msgid "Transparent Header Color"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:71
+#: includes/libs/framework/theme-options/options-file/header.php:75
+msgid "Dark (For light background)"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:72
+#: includes/libs/framework/theme-options/options-file/header.php:76
+msgid "Light (For dark Background)"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:81
+msgid "Logo Upload"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:82
+#: includes/libs/framework/metabox/page-options.php:91
+#: includes/libs/framework/metabox/page-options.php:102
+#: includes/libs/framework/metabox/page-options.php:111
+#: includes/libs/framework/metabox/page-options.php:136
+#: includes/libs/framework/metabox/page-options.php:193
+#: includes/libs/framework/theme-options/options-file/error.php:50
+#: includes/libs/framework/theme-options/options-file/header.php:287
+#: includes/libs/framework/theme-options/options-file/header.php:317
+#: includes/libs/framework/theme-options/options-file/header.php:325
+#: includes/libs/framework/theme-options/options-file/header.php:333
+#: includes/libs/framework/theme-options/options-file/header.php:345
+#: includes/libs/framework/theme-options/options-file/header.php:352
+#: includes/libs/framework/theme-options/options-file/header.php:369
+#: includes/libs/framework/theme-options/options-file/header.php:376
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:31
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:221
+msgid "Upload"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:83
+msgid "Upload logo for Header"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:90
+#: includes/libs/framework/theme-options/options-file/header.php:332
+msgid "Retina Logo Upload @2x"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:92
+#: includes/libs/framework/theme-options/options-file/header.php:334
+msgid "Upload your Retina Logo. This should be your Logo in double size (If your logo is 100 x 20px, it should be 200 x 40px)"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:100
+#: includes/libs/framework/theme-options/options-file/header.php:343
+msgid "Sticky Logo"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:101
+#: includes/libs/framework/theme-options/options-file/header.php:344
+msgid "Upload logo for Header Sticky and Inner Page."
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:109
+#: includes/libs/framework/theme-options/options-file/header.php:351
+msgid "Sticky Retina Logo @2x"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:110
+msgid "Upload Retina logo for Header Sticky."
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:117
+#: includes/libs/framework/theme-options/options-file/header.php:203
+msgid "Header Menu Style"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:124
+#: includes/libs/framework/metabox/page-options.php:179
+#: includes/libs/framework/theme-options/options-file/header.php:220
+#: includes/libs/framework/theme-options/options-file/header.php:277
+msgid "Menu Text Color"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:125
+#: includes/libs/framework/metabox/page-options.php:145
+#: includes/libs/framework/metabox/page-options.php:180
+#: includes/libs/framework/theme-options/options-file/header.php:221
+#: includes/libs/framework/theme-options/options-file/header.php:243
+#: includes/libs/framework/theme-options/options-file/header.php:278
+msgid "You can change menu text color."
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:134
+#: includes/libs/framework/metabox/page-options.php:191
+#: includes/libs/framework/theme-options/options-file/header.php:232
+#: includes/libs/framework/theme-options/options-file/header.php:285
+msgid "Menu Text Hover Color"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:135
+#: includes/libs/framework/metabox/page-options.php:153
+#: includes/libs/framework/metabox/page-options.php:192
+#: includes/libs/framework/theme-options/options-file/header.php:233
+#: includes/libs/framework/theme-options/options-file/header.php:251
+#: includes/libs/framework/theme-options/options-file/header.php:286
+msgid "You can change menu text hover color."
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:144
+msgid "Menu Dropdown Color"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:152
+msgid "Menu Dropdown Hover Color"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:163
+msgid "Menu Hover BG Color"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:164
+msgid "You can change menu background color."
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:173
+#: includes/libs/framework/theme-options/options-file/header.php:260
+msgid "Header Sticky Menu Style"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:201
+msgid "Header Button Style"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:208
+msgid "Nav Button"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:217
+#: includes/libs/framework/metabox/page-options.php:257
+#: includes/libs/framework/metabox/page-options.php:292
+#: includes/libs/framework/metabox/page-options.php:361
+#: includes/libs/framework/theme-options/options-file/blog-single.php:532
+#: includes/libs/framework/theme-options/options-file/blog-single.php:564
+#: includes/libs/framework/theme-options/options-file/blog-single.php:630
+#: includes/libs/framework/theme-options/options-file/blog-single.php:741
+#: includes/libs/framework/theme-options/options-file/blog-single.php:863
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1132
+#: includes/libs/framework/theme-options/options-file/blog.php:561
+#: includes/libs/framework/theme-options/options-file/blog.php:887
+#: includes/libs/framework/theme-options/options-file/blog.php:1082
+#: includes/libs/framework/theme-options/options-file/header.php:296
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:793
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:827
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:862
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:896
+msgid "Color"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:218
+#: includes/libs/framework/metabox/page-options.php:258
+#: includes/libs/framework/metabox/page-options.php:293
+#: includes/libs/framework/metabox/page-options.php:325
+#: includes/libs/framework/theme-options/options-file/general.php:126
+#: includes/libs/framework/theme-options/options-file/header.php:140
+#: includes/libs/framework/theme-options/options-file/header.php:177
+msgid "Choose button color"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:228
+#: includes/libs/framework/metabox/page-options.php:303
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1124
+msgid "BG Color"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:229
+#: includes/libs/framework/metabox/page-options.php:269
+#: includes/libs/framework/metabox/page-options.php:304
+#: includes/libs/framework/metabox/page-options.php:336
+#: includes/libs/framework/theme-options/options-file/header.php:150
+#: includes/libs/framework/theme-options/options-file/header.php:187
+msgid "Choose button background color"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:239
+#: includes/libs/framework/theme-options/options-file/blog-single.php:599
+#: includes/libs/framework/theme-options/options-file/blog-single.php:682
+#: includes/libs/framework/theme-options/options-file/blog-single.php:937
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1096
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1162
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1264
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1309
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1460
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1480
+#: includes/libs/framework/theme-options/options-file/blog.php:649
+#: includes/libs/framework/theme-options/options-file/blog.php:816
+#: includes/libs/framework/theme-options/options-file/blog.php:919
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1093
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1181
+msgid "Border"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:247
+#: includes/libs/framework/theme-options/options-file/blog-single.php:955
+#: includes/libs/framework/theme-options/options-file/blog-single.php:966
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1105
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1276
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1320
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1471
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1491
+#: includes/libs/framework/theme-options/options-file/blog-single.php:2183
+#: includes/libs/framework/theme-options/options-file/blog.php:665
+#: includes/libs/framework/theme-options/options-file/blog.php:771
+#: includes/libs/framework/theme-options/options-file/blog.php:838
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:393
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:540
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:667
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1008
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1111
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1199
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1305
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1432
+msgid "Border Radius"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:268
+#: includes/libs/framework/metabox/page-options.php:335
+msgid "Hover BG Color"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:279
+msgid "Hover Border"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:286
+msgid "Header Sticky Button Style"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:314
+#: includes/libs/framework/metabox/page-options.php:739
+#: includes/libs/framework/theme-options/options-file/blog.php:576
+#: includes/libs/framework/theme-options/options-file/blog.php:736
+#: includes/libs/framework/theme-options/options-file/footer.php:157
+#: includes/libs/framework/theme-options/options-file/style.php:406
+msgid "Border Color"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:316
+#: includes/libs/framework/metabox/page-options.php:348
+msgid "Choose button border color"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:324
+#: includes/libs/framework/theme-options/options-file/blog-single.php:639
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1141
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1231
+#: includes/libs/framework/theme-options/options-file/blog.php:468
+#: includes/libs/framework/theme-options/options-file/blog.php:568
+#: includes/libs/framework/theme-options/options-file/blog.php:607
+#: includes/libs/framework/theme-options/options-file/blog.php:703
+msgid "Hover Color"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:346
+#: includes/libs/framework/theme-options/options-file/blog-single.php:608
+#: includes/libs/framework/theme-options/options-file/blog-single.php:691
+#: includes/libs/framework/theme-options/options-file/blog-single.php:975
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1174
+#: includes/libs/framework/theme-options/options-file/blog-single.php:2173
+#: includes/libs/framework/theme-options/options-file/blog.php:658
+#: includes/libs/framework/theme-options/options-file/style.php:285
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:530
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:657
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:998
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1295
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1422
+msgid "Hover Border Color"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:355
+msgid "Burger Menu Style"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:362
+#: includes/libs/framework/theme-options/options-file/header.php:297
+msgid "Choose burger menu color"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:382
+msgid "Page Header Option"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:385
+#: includes/libs/framework/theme-options/options-file/page-header.php:118
+msgid "Enabled"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:386
+#: includes/libs/framework/theme-options/options-file/page-header.php:119
+msgid "Disabled"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:395
+msgid "Header Image"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:396
+#: includes/libs/framework/metabox/page-options.php:695
+#: includes/libs/framework/theme-options/options-file/error.php:80
+#: includes/libs/framework/theme-options/options-file/footer.php:113
+#: includes/libs/framework/theme-options/options-file/page-header.php:85
+#: includes/libs/framework/theme-options/options-file/page-header.php:209
+#: includes/libs/framework/theme-options/options-file/page-header.php:305
+#: includes/libs/framework/theme-options/options-file/page-header.php:394
+msgid "Default: Featured image, if fail will get image from global settings."
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:406
+#: includes/libs/framework/theme-options/options-file/page-header.php:157
+msgid "Page Title Type"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:410
+#: includes/libs/framework/metabox/page-options.php:499
+#: includes/libs/framework/theme-options/options-file/blog-single.php:15
+#: includes/libs/framework/theme-options/options-file/blog-single.php:120
+#: includes/libs/framework/theme-options/options-file/blog-single.php:335
+#: includes/libs/framework/theme-options/options-file/blog.php:14
+#: includes/libs/framework/theme-options/options-file/blog.php:76
+#: includes/libs/framework/theme-options/options-file/page-header.php:161
+#: includes/libs/framework/theme-options/options-file/page.php:59
+msgid "Custom"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:412
+#: includes/libs/framework/theme-options/options-file/page-header.php:163
+msgid "Select the type of title to display in the page header."
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:419
+#: includes/libs/framework/theme-options/options-file/page-header.php:169
+msgid "Custom Title"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:420
+msgid "Set custom title for the page header. Default: The post title."
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:426
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1330
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1544
+#: includes/libs/framework/theme-options/options-file/page-header.php:76
+#: includes/libs/framework/theme-options/options-file/page-header.php:177
+#: includes/libs/framework/theme-options/options-file/page-header.php:273
+#: includes/libs/framework/theme-options/options-file/page-header.php:362
+msgid "Title Typography"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:434
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1342
+#: includes/libs/framework/theme-options/options-file/blog.php:990
+#: includes/libs/framework/theme-options/options-file/page-header.php:188
+#: includes/libs/framework/theme-options/options-file/page-header.php:284
+#: includes/libs/framework/theme-options/options-file/page-header.php:373
+msgid "Title Color"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:442
+msgid "Header Breadcrumbs"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:443
+msgid "Display breadcrumbs on the page header"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:453
+#: includes/libs/framework/theme-options/options-file/blog-single.php:30
+#: includes/libs/framework/theme-options/options-file/blog.php:27
+msgid "Layouts"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:460
+#: includes/libs/framework/theme-options/options-file/blog-single.php:46
+#: includes/libs/framework/theme-options/options-file/blog.php:31
+#: includes/libs/framework/theme-options/options-file/blog.php:37
+#: includes/libs/framework/theme-options/options-file/page.php:20
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:46
+msgid "Layout"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:475
+#: includes/libs/framework/theme-options/options-file/blog-single.php:60
+#: includes/libs/framework/theme-options/options-file/page.php:35
+msgid "Sidebar Width"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:487
+#: includes/libs/framework/theme-options/options-file/page.php:47
+msgid "Sidebar Side Gap"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:508
+#: includes/libs/framework/theme-options/options-file/blog.php:85
+#: includes/libs/framework/theme-options/options-file/page.php:68
+msgid "Custom Sidebar Gap"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:515
+#: includes/libs/framework/theme-options/options-file/blog.php:92
+#: includes/libs/framework/theme-options/options-file/page.php:75
+msgid "Set custom sidebar gap in px or %"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:523
+#: includes/libs/framework/theme-options/options-file/blog-single.php:116
+#: includes/libs/framework/theme-options/options-file/blog-single.php:331
+#: includes/libs/framework/theme-options/options-file/blog.php:99
+#: includes/libs/framework/theme-options/options-file/page.php:83
+msgid "Container Type"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:526
+#: includes/libs/framework/theme-options/options-file/blog-single.php:118
+#: includes/libs/framework/theme-options/options-file/blog-single.php:333
+#: includes/libs/framework/theme-options/options-file/blog.php:101
+#: includes/libs/framework/theme-options/options-file/page.php:85
+msgid "Container"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:527
+#: includes/libs/framework/theme-options/options-file/blog-single.php:119
+#: includes/libs/framework/theme-options/options-file/blog-single.php:334
+#: includes/libs/framework/theme-options/options-file/blog.php:102
+#: includes/libs/framework/theme-options/options-file/page.php:86
+msgid "Container Fluid"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:536
+#: includes/libs/framework/theme-options/options-file/blog-single.php:129
+#: includes/libs/framework/theme-options/options-file/page.php:95
+msgid "Custom Container Width"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:539
+#: includes/libs/framework/theme-options/options-file/blog-single.php:132
+#: includes/libs/framework/theme-options/options-file/page.php:98
+msgid "Set custom container width in px or %"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:630
+#: includes/libs/framework/theme-options/options-file/footer.php:17
+msgid "Footer"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:637
+#: includes/libs/framework/theme-options/options-file/footer.php:40
+msgid "Switch Footer Dark or Light"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:639
+#: includes/libs/framework/theme-options/options-file/footer.php:42
+msgid "Dark"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:640
+#: includes/libs/framework/theme-options/options-file/footer.php:43
+msgid "Light"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:648
+msgid "Footer Social Show/Hide"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:655
+msgid "Padding Top/Bottom"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:668
+#: includes/libs/framework/theme-options/options-file/footer.php:64
+msgid "Copyright Text"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:673
+msgid " Footer Style"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:679
+#: includes/libs/framework/theme-options/options-file/footer.php:97
+msgid "Footer Background Color"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:687
+#: includes/libs/framework/theme-options/options-file/footer.php:105
+msgid "Widget Title Color"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:694
+#: includes/libs/framework/theme-options/options-file/error.php:79
+#: includes/libs/framework/theme-options/options-file/footer.php:112
+#: includes/libs/framework/theme-options/options-file/page-header.php:84
+#: includes/libs/framework/theme-options/options-file/page-header.php:208
+#: includes/libs/framework/theme-options/options-file/page-header.php:304
+#: includes/libs/framework/theme-options/options-file/page-header.php:393
+msgid "Header Background"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:712
+#: includes/libs/framework/theme-options/options-file/footer.php:130
+#: includes/libs/framework/theme-options/options-file/style.php:62
+#: includes/libs/framework/theme-options/options-file/style.php:340
+msgid "Link Color"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:718
+#: includes/libs/framework/theme-options/options-file/footer.php:136
+msgid "Link Color Hover"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:727
+#: includes/libs/framework/theme-options/options-file/footer.php:145
+msgid " Social Link"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:733
+#: includes/libs/framework/theme-options/options-file/blog-single.php:648
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1150
+#: includes/libs/framework/theme-options/options-file/blog-single.php:2123
+#: includes/libs/framework/theme-options/options-file/blog.php:961
+#: includes/libs/framework/theme-options/options-file/footer.php:151
+#: includes/libs/framework/theme-options/options-file/general.php:125
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:480
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:605
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:948
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1058
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1144
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1245
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1370
+msgid "Icon Color"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:747
+#: includes/libs/framework/theme-options/options-file/blog-single.php:895
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1201
+#: includes/libs/framework/theme-options/options-file/blog-single.php:2152
+#: includes/libs/framework/theme-options/options-file/blog.php:623
+#: includes/libs/framework/theme-options/options-file/footer.php:165
+#: includes/libs/framework/theme-options/options-file/style.php:261
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:509
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:636
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:977
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1274
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1401
+msgid "Hover Background Color"
+msgstr ""
+
+#: includes/libs/framework/metabox/page-options.php:756
+#: includes/libs/framework/theme-options/options-file/blog-single.php:2131
+#: includes/libs/framework/theme-options/options-file/footer.php:174
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:488
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:614
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:956
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1253
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1379
+msgid "Hover Icon Color"
+msgstr ""
+
+#: includes/libs/framework/metabox/post-options.php:8
+msgid "Post Options"
+msgstr ""
+
+#: includes/libs/framework/metabox/post-options.php:15
+msgid "Post Video"
+msgstr ""
+
+#: includes/libs/framework/metabox/post-options.php:20
+#: includes/libs/framework/metabox/project-options.php:92
+#: includes/libs/framework/metabox/project-options.php:153
+msgid "Video URL"
+msgstr ""
+
+#: includes/libs/framework/metabox/post-options.php:21
+#: includes/libs/framework/metabox/project-options.php:154
+msgid "Enter Video URL(Youtube and Vimeo) (or) Leave it to aply theme default."
+msgstr ""
+
+#: includes/libs/framework/metabox/product-options.php:27
+#: includes/libs/framework/metabox/service-options.php:30
+msgid "Text"
+msgstr ""
+
+#: includes/libs/framework/metabox/product-options.php:68
+msgid "Slider Image"
+msgstr ""
+
+#: includes/libs/framework/metabox/product-options.php:86
+msgid "Shipping & Returns Tab Content"
+msgstr ""
+
+#: includes/libs/framework/metabox/project-options.php:8
+msgid "Project Options"
+msgstr ""
+
+#: includes/libs/framework/metabox/project-options.php:100
+msgid "Project Logo"
+msgstr ""
+
+#: includes/libs/framework/metabox/project-options.php:105
+msgid "Upload Project Logo"
+msgstr ""
+
+#: includes/libs/framework/metabox/project-options.php:112
+msgid "Project Info"
+msgstr ""
+
+#: includes/libs/framework/metabox/project-options.php:117
+msgid "Info Title"
+msgstr ""
+
+#: includes/libs/framework/metabox/project-options.php:122
+msgid "Info Value"
+msgstr ""
+
+#: includes/libs/framework/metabox/project-options.php:148
+msgid "Project Video"
+msgstr ""
+
+#: includes/libs/framework/metabox/properties-area-taxonomy.php:27
+msgid "Font Icon"
+msgstr ""
+
+#: includes/libs/framework/metabox/properties-area-taxonomy.php:28
+#: includes/libs/framework/metabox/properties-area-taxonomy.php:47
+msgid "Image Icon"
+msgstr ""
+
+#: includes/libs/framework/metabox/properties-options.php:12
+msgid "Item Options"
+msgstr ""
+
+#: includes/libs/framework/metabox/properties-options.php:19
+msgid "Basic Information"
+msgstr ""
+
+#: includes/libs/framework/metabox/properties-options.php:24
+msgid "Feet Label"
+msgstr ""
+
+#: includes/libs/framework/metabox/properties-options.php:25
+msgid "Enter feet label of this properties."
+msgstr ""
+
+#: includes/libs/framework/metabox/properties-options.php:32
+msgid "Feet"
+msgstr ""
+
+#: includes/libs/framework/metabox/properties-options.php:33
+msgid "How many feet (only digits) of this properties."
+msgstr ""
+
+#: includes/libs/framework/metabox/properties-options.php:39
+msgid "Feet Icon"
+msgstr ""
+
+#: includes/libs/framework/metabox/properties-options.php:40
+msgid "Choose feet icon of this properties."
+msgstr ""
+
+#: includes/libs/framework/metabox/properties-options.php:46
+msgid "Bathroom Label"
+msgstr ""
+
+#: includes/libs/framework/metabox/properties-options.php:47
+msgid "Enter bathrooms label of this properties."
+msgstr ""
+
+#: includes/libs/framework/metabox/properties-options.php:53
+msgid "Bathroom Number"
+msgstr ""
+
+#: includes/libs/framework/metabox/properties-options.php:54
+msgid "How many bathroom (only digits) of this properties."
+msgstr ""
+
+#: includes/libs/framework/metabox/properties-options.php:61
+msgid "Bathroom Icon"
+msgstr ""
+
+#: includes/libs/framework/metabox/properties-options.php:62
+msgid "Choose bathroom icon of this properties."
+msgstr ""
+
+#: includes/libs/framework/metabox/properties-options.php:68
+msgid "Bedroom Label"
+msgstr ""
+
+#: includes/libs/framework/metabox/properties-options.php:69
+msgid "Enter bedroom label of this properties."
+msgstr ""
+
+#: includes/libs/framework/metabox/properties-options.php:75
+msgid "Bedroom Number"
+msgstr ""
+
+#: includes/libs/framework/metabox/properties-options.php:76
+msgid "How many bedroom (only digits) of this properties"
+msgstr ""
+
+#: includes/libs/framework/metabox/properties-options.php:83
+msgid "Bedroom Icon"
+msgstr ""
+
+#: includes/libs/framework/metabox/properties-options.php:84
+msgid "Choose bedroom icon of this properties."
+msgstr ""
+
+#: includes/libs/framework/metabox/properties-options.php:91
+msgid "Garage size"
+msgstr ""
+
+#: includes/libs/framework/metabox/properties-options.php:92
+msgid "Garage size. E.g. \"2 auto\" or \"200 SqFt\" or \"45 m^2\""
+msgstr ""
+
+#: includes/libs/framework/metabox/properties-options.php:98
+msgid "Garage Icon"
+msgstr ""
+
+#: includes/libs/framework/metabox/properties-options.php:99
+msgid "Choose garage icon of this properties."
+msgstr ""
+
+#: includes/libs/framework/metabox/properties-options.php:105
+msgid "Total Availability"
+msgstr ""
+
+#: includes/libs/framework/metabox/properties-options.php:106
+msgid "Availability total. E.g. \"66 Available\" or \"200 Available\" or \"45 Available\""
+msgstr ""
+
+#: includes/libs/framework/metabox/properties-options.php:112
+msgid "Availability Icon"
+msgstr ""
+
+#: includes/libs/framework/metabox/properties-options.php:113
+msgid "Choose availability icon of this properties."
+msgstr ""
+
+#: includes/libs/framework/metabox/properties-options.php:119
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:808
+msgid "Price"
+msgstr ""
+
+#: includes/libs/framework/metabox/properties-options.php:120
+msgid "Enter the price of this properties."
+msgstr ""
+
+#: includes/libs/framework/metabox/service-options.php:12
+msgid "Service Options"
+msgstr ""
+
+#: includes/libs/framework/metabox/service-options.php:19
+msgid "Lists"
+msgstr ""
+
+#: includes/libs/framework/metabox/service-options.php:55
+#: includes/libs/framework/theme-options/options-file/general.php:30
+msgid "Media"
+msgstr ""
+
+#: includes/libs/framework/metabox/team-options.php:12
+msgid "Team Options"
+msgstr ""
+
+#: includes/libs/framework/metabox/team-options.php:19
+#: includes/libs/framework/metabox/team-options.php:24
+msgid "Social Media"
+msgstr ""
+
+#: includes/libs/framework/metabox/team-options.php:30
+msgid "Social Platform"
+msgstr ""
+
+#: includes/libs/framework/metabox/team-options.php:45
+msgid "Profile URL"
+msgstr ""
+
+#: includes/libs/framework/metabox/team-options.php:46
+msgid "https://facebook.com/username"
+msgstr ""
+
+#: includes/libs/framework/metabox/team-options.php:53
+msgid "Choose an icon for the platform (optional)"
+msgstr ""
+
+#: includes/libs/framework/metabox/team-options.php:80
+#: includes/libs/framework/metabox/team-options.php:85
+msgid "Designation"
+msgstr ""
+
+#: includes/libs/framework/metabox/team-options.php:86
+msgid "Enter the team member designation (e.g., Developer, Designer)"
+msgstr ""
+
+#: includes/libs/framework/metabox/video-options.php:12
+msgid "Video Options"
+msgstr ""
+
+#: includes/libs/framework/theme-options/loader.php:34
+msgid "All rights reserved by <a href=\"https://themecrave.com\">ThemeCrave</a>"
+msgstr ""
+
+#: includes/libs/framework/theme-options/loader.php:57
+msgid "CSF Framework is not activated. Please install and activate it."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/backup.php:15
+msgid "Backups"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:22
+msgid "Blog Single"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:24
+msgid "Blog Single Options"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:47
+msgid "Manages the position of the sidebar for blog single page."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:72
+msgid "Blog Sidebar Side Gap"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:93
+#: includes/libs/framework/theme-options/options-file/blog.php:295
+msgid "Feature Image Size for Post"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:94
+#: includes/libs/framework/theme-options/options-file/blog.php:296
+msgid "Select the image size for the post feature image."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:103
+#: includes/libs/framework/theme-options/options-file/blog.php:305
+msgid "Custom Image Size"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:106
+#: includes/libs/framework/theme-options/options-file/blog.php:308
+msgid "Set custom image size in width x height format (e.g., 800x600)."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:146
+msgid "Show Author Meta."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:153
+msgid "Show Comments Meta"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:160
+msgid "Show Category"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:167
+msgid "Display the Post Navigation."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:175
+msgid "Show Tags"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:183
+msgid "Tags Title"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:184
+msgid "Tags:"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:192
+msgid "Single Tags Link"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:200
+msgid "Social Share and Author Box Settings"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:206
+msgid "Show Author Box"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:213
+msgid "Display the Social Share for blog single post."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:221
+msgid "Share Title"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:222
+msgid "Share on Social:"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:239
+msgid "Twitter (X)"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:266
+msgid "Email"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:277
+msgid "Related Posts"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:281
+msgid "Show/Hide Related"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:282
+msgid "Show/Hide related section (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:293
+#: includes/libs/framework/theme-options/options-file/blog.php:444
+#: includes/libs/framework/theme-options/options-file/blog.php:978
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:774
+#: includes/libs/framework/theme-options/widgets/recent-post.php:57
+#: includes/libs/updater/themeupdater/view/_update-status.php:63
+msgid "Title"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:294
+msgid "Type your title here (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:306
+#: includes/libs/framework/theme-options/options-file/blog-single.php:470
+#: includes/libs/framework/theme-options/options-file/blog-single.php:548
+#: includes/libs/framework/theme-options/options-file/blog-single.php:723
+#: includes/libs/framework/theme-options/options-file/blog-single.php:850
+#: includes/libs/framework/theme-options/options-file/blog-single.php:2093
+#: includes/libs/framework/theme-options/options-file/blog.php:450
+#: includes/libs/framework/theme-options/options-file/blog.php:494
+#: includes/libs/framework/theme-options/options-file/blog.php:545
+#: includes/libs/framework/theme-options/options-file/blog.php:594
+#: includes/libs/framework/theme-options/options-file/blog.php:680
+#: includes/libs/framework/theme-options/options-file/blog.php:875
+#: includes/libs/framework/theme-options/options-file/blog.php:1070
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:412
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:448
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:573
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:779
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:813
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:848
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:882
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:916
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1213
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1338
+msgid "Typography"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:307
+msgid "Set the title Typography and color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:319
+#: includes/libs/framework/theme-options/options-file/blog-single.php:508
+msgid "Alignment"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:320
+#: includes/libs/framework/theme-options/options-file/blog-single.php:509
+msgid "Set alignment for the post title (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:322
+#: includes/libs/framework/theme-options/options-file/blog-single.php:511
+msgid "Left"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:323
+#: includes/libs/framework/theme-options/options-file/blog-single.php:512
+msgid "Center"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:324
+#: includes/libs/framework/theme-options/options-file/blog-single.php:513
+msgid "Right"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:347
+msgid "Post Per Page"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:352
+msgid "Set the number of related posts to display."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:362
+#: includes/libs/framework/theme-options/widgets/recent-post.php:40
+msgid "Order"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:363
+msgid "Choose the order of related posts (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:376
+msgid "Organize how you want the layout to appear (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:392
+msgid "Configure the slider settings below."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:397
+msgid "Slide To Show"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:398
+msgid "Number of slides visible at once in the slider."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:405
+msgid "Autoplay"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:406
+msgid "Enable autoplay for the slider."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:417
+msgid "Loop"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:418
+msgid "Enable looping for the slider."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:429
+msgid "Navigation"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:430
+msgid "Show navigation arrows for the slider."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:440
+#: includes/libs/framework/theme-options/options-file/blog.php:672
+msgid "Pagination"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:441
+msgid "Show pagination for the slider."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:455
+#: includes/libs/framework/theme-options/options-file/footer.php:92
+#: includes/libs/framework/theme-options/options-file/style.php:3
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:285
+#: includes/libs/framework/theme-options/widgets/recent-post.php:68
+msgid "Style"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:471
+#: includes/libs/framework/theme-options/options-file/blog-single.php:549
+#: includes/libs/framework/theme-options/options-file/blog-single.php:724
+#: includes/libs/framework/theme-options/options-file/blog-single.php:851
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1215
+#: includes/libs/framework/theme-options/options-file/blog.php:451
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:780
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:814
+msgid "Pick a title typography option with each property (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:495
+#: includes/libs/framework/theme-options/options-file/custom_code.php:60
+#: includes/libs/framework/theme-options/options-file/custom_code.php:86
+#: includes/libs/framework/theme-options/options-file/custom_code.php:105
+msgid "Max Width"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:496
+msgid "Set max width for the post title (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:522
+#: includes/libs/framework/theme-options/options-file/blog-single.php:579
+#: includes/libs/framework/theme-options/options-file/blog-single.php:662
+#: includes/libs/framework/theme-options/options-file/blog-single.php:771
+#: includes/libs/framework/theme-options/options-file/blog-single.php:911
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1086
+#: includes/libs/framework/theme-options/options-file/blog-single.php:2203
+#: includes/libs/framework/theme-options/options-file/blog.php:477
+#: includes/libs/framework/theme-options/options-file/blog.php:515
+#: includes/libs/framework/theme-options/options-file/blog.php:628
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:335
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:559
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:686
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1027
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1324
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1451
+msgid "Margin"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:523
+msgid "Set margin for the post title"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:533
+msgid "Set color the "
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:565
+#: includes/libs/framework/theme-options/options-file/blog-single.php:631
+#: includes/libs/framework/theme-options/options-file/blog-single.php:640
+#: includes/libs/framework/theme-options/options-file/blog-single.php:742
+#: includes/libs/framework/theme-options/options-file/blog-single.php:864
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1133
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1142
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1232
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:794
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:828
+msgid "Pick a title color (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:580
+#: includes/libs/framework/theme-options/options-file/blog-single.php:663
+#: includes/libs/framework/theme-options/options-file/blog-single.php:772
+#: includes/libs/framework/theme-options/options-file/blog-single.php:912
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1087
+#: includes/libs/framework/theme-options/options-file/blog.php:478
+#: includes/libs/framework/theme-options/options-file/blog.php:516
+msgid "Allow your users to choose the margin they want (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:590
+#: includes/libs/framework/theme-options/options-file/blog-single.php:673
+#: includes/libs/framework/theme-options/options-file/blog-single.php:783
+#: includes/libs/framework/theme-options/options-file/blog-single.php:925
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1075
+#: includes/libs/framework/theme-options/options-file/blog-single.php:2192
+#: includes/libs/framework/theme-options/options-file/blog-single.php:2220
+#: includes/libs/framework/theme-options/options-file/blog-single.php:2242
+#: includes/libs/framework/theme-options/options-file/blog.php:528
+#: includes/libs/framework/theme-options/options-file/blog.php:640
+#: includes/libs/framework/theme-options/options-file/blog.php:805
+#: includes/libs/framework/theme-options/options-file/style.php:309
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:307
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:321
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:349
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:549
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:676
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:715
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:742
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1017
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1081
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1169
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1314
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1441
+msgid "Padding"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:591
+#: includes/libs/framework/theme-options/options-file/blog-single.php:674
+#: includes/libs/framework/theme-options/options-file/blog-single.php:784
+#: includes/libs/framework/theme-options/options-file/blog-single.php:926
+#: includes/libs/framework/theme-options/options-file/blog.php:529
+#: includes/libs/framework/theme-options/options-file/blog.php:641
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1082
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1170
+msgid "Allow your users to choose the padding they want (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:600
+#: includes/libs/framework/theme-options/options-file/blog-single.php:683
+#: includes/libs/framework/theme-options/options-file/blog-single.php:938
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1163
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1924
+#: includes/libs/framework/theme-options/options-file/blog-single.php:2049
+#: includes/libs/framework/theme-options/options-file/blog.php:650
+#: includes/libs/framework/theme-options/options-file/blog.php:920
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1094
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1182
+msgid "Allow your users to choose the border they want (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:609
+#: includes/libs/framework/theme-options/options-file/blog-single.php:692
+#: includes/libs/framework/theme-options/options-file/blog-single.php:976
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1175
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1936
+#: includes/libs/framework/theme-options/options-file/blog-single.php:2061
+msgid "Allow your users to choose border hover colour they want (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:618
+#: includes/libs/framework/theme-options/options-file/blog.php:539
+#: includes/libs/framework/theme-options/options-file/blog.php:1003
+msgid "Meta"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:649
+#: includes/libs/framework/theme-options/options-file/blog-single.php:702
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1151
+msgid "Set the icon color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:701
+msgid "Post Status Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:755
+#: includes/libs/framework/theme-options/options-file/blog-single.php:881
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1187
+#: includes/libs/framework/theme-options/options-file/blog.php:617
+msgid "Background"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:756
+#: includes/libs/framework/theme-options/options-file/blog-single.php:882
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1188
+msgid "Allow your users to choose the background they want (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:801
+msgid "Tags Style"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:806
+#: includes/libs/framework/theme-options/options-file/blog-single.php:992
+msgid "Heading Title Typography"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:807
+#: includes/libs/framework/theme-options/options-file/blog-single.php:993
+msgid "Pick a heading typography option with each property (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:820
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1006
+#: includes/libs/framework/theme-options/options-file/error.php:106
+msgid "Heading Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:821
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1007
+msgid "Pick a heading color (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:840
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1026
+msgid "Gap"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:841
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1027
+msgid "Allow your users to choose the gap they want between heading meta, social icon (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:896
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1202
+msgid "Allow your users to choose background hover colour they want (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:956
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1953
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1112
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1200
+msgid "Allow your users to choose the border radius they want (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:987
+#: includes/libs/framework/theme-options/widgets/social-links.php:9
+msgid "Social Links"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1037
+msgid "Social Links Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1038
+msgid "Set the color for social links."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1048
+msgid "Social Links Hover Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1049
+msgid "Set the hover color for social links."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1064
+#: includes/libs/framework/theme-options/options-file/blog-single.php:2141
+#: includes/libs/framework/theme-options/options-file/blog.php:793
+#: includes/libs/framework/theme-options/options-file/blog.php:945
+#: includes/libs/framework/theme-options/options-file/style.php:240
+#: includes/libs/framework/theme-options/options-file/style.php:386
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:498
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:625
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:966
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1041
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1263
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1390
+msgid "Background Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1065
+msgid "Set the background color for the single post meta bar."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1076
+#: includes/libs/framework/theme-options/options-file/blog.php:1054
+msgid "Set padding for the meta wrapper."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1097
+msgid "Set border for meta bar."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1106
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:394
+msgid "Set border radius."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1120
+msgid "Related"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1214
+msgid "Post Title Typography"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1247
+msgid "Navigation Style"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1255
+msgid "Navigation Background Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1256
+msgid "Set the background color for the single post navigation."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1265
+msgid "Set the border for the single post navigation."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1277
+msgid "Set the border radius for the single post navigation."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1284
+msgid "Navigation Arrow Style"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1290
+msgid "Arrow Background"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1291
+msgid "Set the background color for the single post navigation arrows."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1299
+msgid "Arrow Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1300
+msgid "Set the color for the single post navigation arrows."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1310
+msgid "Set the border for the single post navigation arrow."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1321
+msgid "Set the border radius for the single post navigation arrow."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1331
+msgid "Set the typography for the title."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1343
+msgid "Set the color for the single post navigation title."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1353
+msgid "Subtitle Typography"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1354
+msgid "Set the typography for the subtitle."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1363
+msgid "Subtitle Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1364
+msgid "Set the color for the single post navigation subtitle."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1372
+msgid "Subtitle Hover Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1373
+msgid "Set the hover color for the single post navigation subtitle."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1382
+msgid "Author Box Style"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1390
+msgid "Author Box Background Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1391
+msgid "Set the background color for the author box."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1399
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1612
+msgid "Name Typography"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1400
+msgid "Set the typography for the author name."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1410
+msgid "Author Name Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1411
+msgid "Set the color for the author name in the author box."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1419
+msgid "Designation Typography"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1420
+msgid "Set the typography for the author designation."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1430
+msgid "Author Designation Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1431
+msgid "Set the color for the author designation in the author box."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1441
+msgid "Description Typography"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1442
+msgid "Set the typography for the author description."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1451
+msgid "Author Description Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1452
+msgid "Set the color for the author description in the author box."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1461
+msgid "Set the border for the single author box."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1472
+msgid "Set the border radius for the single author box."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1481
+msgid "Set the border for the single author box social wrapper."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1492
+msgid "Set the border radius for the single author box social wrapper."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1500
+msgid "Social Border"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1501
+msgid "Set the border for the single author box social icon."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1511
+msgid "Social Border Radius"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1512
+msgid "Set the border radius for the single author box social icon."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1520
+msgid "Social Background Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1521
+msgid "Set the background color for the author box social wrapper."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1529
+msgid "Social Box Shadow"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1530
+msgid "do you want to show/hide box shadow of social wrapper"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1533
+msgid "Show"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1534
+msgid "Hide"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1539
+msgid "Comments Form"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1545
+msgid "Pick a typography title with each property (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1556
+#: includes/libs/framework/theme-options/options-file/blog-single.php:2105
+#: includes/libs/framework/theme-options/options-file/general.php:100
+#: includes/libs/framework/theme-options/options-file/style.php:214
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:426
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:462
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:587
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:930
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1227
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1352
+msgid "Text Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1564
+msgid "Sub Typography"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1565
+msgid "Pick a typography sub title with each property (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1576
+msgid "Sub Title Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1584
+msgid "Sub Title Hover Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1592
+msgid "Sub Title Link Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1600
+msgid "Sub Title Link Hover Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1607
+msgid "Comments Reply"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1613
+msgid "Pick a typography name with each property (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1624
+msgid "Name Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1632
+msgid "Date Typography"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1633
+msgid "Pick a typography date with each property (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1644
+msgid "Date Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1652
+msgid "Date Hover Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1660
+msgid "Content Typography"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1661
+msgid "Pick a typography content with each property (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1672
+#: includes/libs/framework/theme-options/options-file/error.php:114
+msgid "Content Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1680
+msgid "Reply Button Typography"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1681
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1802
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1822
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1977
+#: includes/libs/framework/theme-options/options-file/blog-single.php:2094
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:413
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:449
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:574
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:917
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1214
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1339
+msgid "Pick a typography option with each property (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1692
+msgid "Reply Button Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1700
+msgid "Reply Button Hover Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1708
+msgid "Reply Button Icon Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1716
+msgid "Reply Button Icon Hover Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1724
+msgid "Reply Button Background Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1735
+msgid "Reply Button Hover Background Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1756
+msgid "Reply Button Hover Border Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1766
+msgid "Reply Button Border Radius"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1775
+msgid "Reply Button Padding"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1786
+msgid "Reply Button Margin"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1796
+msgid "Comments Field"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1801
+msgid "Label Typography"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1813
+msgid "Label Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1821
+msgid "Field Typography"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1833
+msgid "Field Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1841
+msgid "Field Hover Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1849
+msgid "Field Placeholder Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1850
+#: includes/libs/framework/theme-options/options-file/style.php:377
+msgid "Set the placeholder color for the single post."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1858
+msgid "Field Background Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1867
+msgid "Field Hover/Focus Background Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1879
+msgid "Field Width"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1880
+msgid "Set comments form field width (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1895
+msgid "Field Height"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1896
+msgid "Set comments form field height (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1911
+msgid "Field Textarea Height"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1912
+msgid "Set comments form textarea height (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1923
+msgid "Field Border"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1935
+msgid "Field Border Hover Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1952
+msgid "Field Border Radius"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1962
+msgid "Field Padding"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1969
+msgid "Field Margin"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1976
+msgid "Cookie Label Typography"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1988
+msgid "Cookie Label Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:1997
+msgid "Checkbox Background Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:2008
+msgid "Checkbox Background Hover Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:2020
+msgid "Field Checkbox Width"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:2021
+msgid "Set comments form field cookie checkbox width (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:2036
+msgid "Field Checkbox Height"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:2037
+msgid "Set comments form field cookie checkbox height (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:2048
+msgid "Field Checkbox Border"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:2060
+msgid "Field Checkbox Border Hover Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:2072
+msgid "Checkbox Active Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:2082
+msgid "Spacing"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:2083
+#: includes/libs/framework/theme-options/options-file/blog-single.php:2221
+msgid "Set padding for the post wrapper"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:2088
+msgid "Comments Button"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:2115
+#: includes/libs/framework/theme-options/options-file/style.php:227
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:436
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:472
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:597
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1237
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1362
+msgid "Hover Text Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:2231
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:731
+msgid "Container Max Width"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:2232
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:732
+msgid "Set container max width for the single post container (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog-single.php:2243
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:743
+msgid "Set padding for the post container"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:38
+msgid "Manages the position of the sidebar for blog page."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:52
+msgid "Blog Archive Sidebar Width"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:64
+msgid "Blog Archive Sidebar Sidebar Gap"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:109
+msgid "Blog Type"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:116
+msgid "Select Blog Layout"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:119
+msgid "Elementor Builder"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:128
+msgid "Select Blog Style"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:129
+msgid "Choose between a Grid or List layout for displaying blog posts."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:144
+msgid "Select Blog Grid Style"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:145
+#: includes/libs/framework/theme-options/options-file/blog.php:166
+msgid "Choose a post style for your blog page."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:147
+#: includes/libs/framework/theme-options/options-file/blog.php:168
+msgid "Style 1"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:148
+#: includes/libs/framework/theme-options/options-file/blog.php:169
+msgid "Style 2"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:149
+#: includes/libs/framework/theme-options/options-file/blog.php:170
+msgid "Style 3"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:150
+msgid "Style 4"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:151
+msgid "Style 5"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:152
+msgid "Style 6"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:153
+msgid "Style 12"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:165
+msgid "Select Blog List Style"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:182
+msgid "Columns"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:183
+msgid "Display number of post per row"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:198
+msgid "Column Gap Horizontal"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:211
+msgid "Column Gap Vertical"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:221
+msgid "Equal Box Height"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:222
+msgid "Enable this option to ensure equal box heights. (Please ensure that all featured images have the same height for optimal results.)"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:234
+msgid "Equal Selector"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:235
+msgid "Select a blog layout for equal height boxes, or leave it blank to apply the theme's default settings."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:258
+msgid "Blog Post Settings"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:265
+msgid "Background Color for Meta Wrapper"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:281
+msgid "Enable Dark Mode"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:283
+msgid "Enable dark mode for blog posts."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:316
+msgid "Title Tag"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:317
+msgid "Choose the HTML tag to use for the blog post title."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:332
+msgid "Title Word limit"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:333
+msgid "Specify the maximum number of words for the blog title."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:342
+msgid "Content Show"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:343
+msgid "Toggle to display the blog content."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:349
+msgid "Content Word Limit"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:350
+msgid "Specify the maximum number of words for the blog content."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:363
+msgid "Show Read More Button"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:364
+msgid "Toggle to show or hide the \"Read More\" button."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:374
+msgid "Button Text"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:375
+msgid "Set the text for the \"Read More\" button."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:395
+msgid "Meta Style"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:396
+msgid "Select the style for displaying post meta information."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:399
+msgid "Box"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:400
+msgid "Inline"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:401
+msgid "Inline With Icon"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:409
+msgid "Define your desired layout configuration, or allow the system to apply the theme's default layout automatically."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:435
+#: includes/libs/framework/theme-options/options-file/blog.php:441
+msgid "Style & Animation"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:469
+msgid "Choose title hover color (or) Leave it empty to apply theme defauls."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:488
+#: includes/libs/importer/class-merlin.php:806
+#: includes/libs/importer/class-merlin.php:2206
+msgid "Content"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:495
+msgid "Pick a content typography option with each property (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:546
+msgid "Pick a meta typography option with each property."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:577
+msgid "Allow your users to choose the border color they want."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:588
+#: includes/libs/framework/theme-options/options-file/style.php:199
+msgid "Button"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:595
+msgid "Set the button typography for blog post buttons."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:608
+msgid "Set the hover color for the blog post title."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:618
+msgid "Set the button background for blog post buttons."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:624
+msgid "Set the hover background color for the blog post button."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:632
+msgid "Set the margin for the blog post button."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:659
+msgid "Set the border for the blog post button."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:666
+msgid "Set the border radius for the blog post button."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:681
+msgid "Set the typography for blog pagination."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:704
+msgid "Set the hover color for blog pagination buttons."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:714
+msgid "Next & Previous Hover Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:715
+msgid "Set the hover color for blog pagination next & previous buttons."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:727
+msgid "Height & Width"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:728
+msgid "Set the height and width for blog pagination buttons."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:737
+msgid "Set the border color for blog pagination buttons."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:747
+msgid "Hover & Active Border Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:748
+msgid "Set the hover border color for blog pagination buttons."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:759
+msgid "Active Background Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:760
+#: includes/libs/framework/theme-options/options-file/blog.php:794
+msgid "Set the background color for blog pagination buttons."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:772
+msgid "Set the border radius for blog pagination buttons."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:782
+msgid "Sidebar"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:788
+msgid "Sidebar Style"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:806
+msgid "Set padding for the widget."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:817
+msgid "Set border for widget."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:839
+#: includes/libs/framework/theme-options/options-file/blog.php:855
+msgid "Set bottom spacing for the widget."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:854
+msgid "Bottom Spacing"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:868
+msgid "Widget Title"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:897
+msgid "Margin Bottom"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:898
+msgid "Set margin bottom for the widget title."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:912
+msgid "Search Form"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:933
+#: includes/libs/framework/theme-options/options-file/style.php:416
+msgid "Focus Border Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:934
+msgid "Choose search focus border color (or) Leave it empty to apply theme defaults."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:946
+msgid "Choose search background color (or) Leave it empty to apply theme defaults."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:962
+msgid "Choose search icon color (or) Leave it empty to apply theme defaults."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:971
+msgid "Recent Post"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:1022
+msgid "Meta Border Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:1031
+msgid "Meta Border Radius"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:1040
+msgid "Meta Thumbnail Border Radius"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:1053
+msgid "Meta Padding"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/blog.php:1063
+msgid "Category and Archive List Style"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/custom_code.php:18
+msgid "Custom Code"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/custom_code.php:24
+msgid "Desktop"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/custom_code.php:25
+#: includes/libs/framework/theme-options/options-file/custom_code.php:43
+#: includes/libs/framework/theme-options/options-file/custom_code.php:69
+#: includes/libs/framework/theme-options/options-file/custom_code.php:95
+msgid "Paste or write your CSS code here to create a style file. (or) Leave it empty to aply theme defauls."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/custom_code.php:34
+#: includes/libs/framework/theme-options/options-file/custom_code.php:53
+#: includes/libs/framework/theme-options/options-file/custom_code.php:79
+msgid "Min Width"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/custom_code.php:35
+msgid "Enter minimum width of dsktop device (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/custom_code.php:42
+msgid "Ipad Landscape"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/custom_code.php:54
+msgid "Enter minimum width of landscape device (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/custom_code.php:61
+msgid "Enter maximum width of landscape device (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/custom_code.php:68
+msgid "Ipad Portrait"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/custom_code.php:80
+msgid "Enter minimum width of portrait device (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/custom_code.php:87
+msgid "Enter maximum width of portrait device (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/custom_code.php:94
+msgid "PHONES"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/custom_code.php:106
+msgid "Enter maximum width of phone device (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/custom_code.php:113
+msgid "JS Code"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/custom_code.php:114
+msgid "Paste or write your JS code here to create a js file. (or) Leave it empty to aply theme defauls."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/custom_code.php:128
+msgid "Header JS Code"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/custom_code.php:129
+msgid "Paste or write your JS code here for header. (or) Leave it empty to aply theme defauls."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/custom_code.php:140
+msgid "Footer JS Code"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/custom_code.php:141
+msgid "Paste or write your JS code here for footer. (or) Leave it empty to aply theme defauls."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/error.php:17
+#: includes/libs/framework/theme-options/options-file/error.php:38
+msgid "404 Page"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/error.php:25
+msgid "Page Type"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/error.php:26
+msgid "Select the type of page to display for 404 errors."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/error.php:29
+msgid "Builder"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/error.php:39
+msgid "Select a page to use as the 404 page."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/error.php:56
+msgid "Error Title"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/error.php:64
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:842
+#: woocommerce/single-product/tabs/description.php:22
+msgid "Description"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/error.php:66
+msgid "The page you’re looking for isn’t here. It may have moved or never existed. No worries - head home or explore the site!"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/error.php:72
+msgid " Style"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/error.php:98
+msgid "Error Text Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/footer.php:26
+msgid "Show/Hide Footer"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/footer.php:27
+msgid "Enable this option to see footer (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/footer.php:50
+msgid "Show/Hide Copyright"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/footer.php:51
+msgid "Enable this option to see footer copyright text (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/footer.php:69
+msgid "You can use the following shortcodes: [current_year], [copyright], [site_title], [theme]"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:14
+msgid "General"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:21
+msgid "Enable Preloader"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:26
+msgid "Preloader type"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:28
+msgid "Animated Text"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:29
+msgid "CSS"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:37
+msgid "Preloader Image"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:38
+msgid "Upload Your Image"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:44
+msgid "Preloader Style"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:48
+msgid "Ball Pulse"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:49
+msgid "Ball Grid Pulse"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:50
+msgid "Ball Clip Rotate"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:51
+msgid "Ball Clip Rotate Pulse"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:52
+msgid "Ball Clip Rotate Multiple"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:53
+msgid "Ball Pulse Rise"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:54
+msgid "Ball Pulse Sync"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:55
+msgid "Ball Beat"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:56
+msgid "Ball Gird Beat"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:57
+msgid "Ball Rotate"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:58
+msgid "Ball Zig-Zag"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:59
+msgid "Ball-Zig-Zag Deflect"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:60
+msgid "Ball Triangle Path"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:61
+msgid "Ball Scale"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:62
+msgid "Ball Scale Ripple"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:63
+msgid "Ball Scale Multiple"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:64
+msgid "Ball Scale Ripple Multiple"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:65
+msgid "Ball Spin Fade Loader"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:66
+msgid "Square Spin"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:67
+msgid "Cube Transition"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:68
+msgid "Line Scale"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:69
+msgid "Line Scale Party"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:70
+msgid "Line Scale Pulse Out"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:71
+msgid "Line Scale Pulse Out Rapid"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:72
+msgid "Line Spin Fade Loader"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:73
+msgid "Triangle Skew Spin"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:74
+msgid "Pacman"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:75
+msgid "Semi Circle Spin"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:82
+msgid "Preloader Text"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:83
+msgid "LOADING"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:89
+msgid "Preloader background"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:109
+msgid "Enable Enable/Disable Smooth Scroll"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:116
+msgid "Display Back To Top Button"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:117
+msgid "Enable/Disable Back To Top Button"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:136
+msgid "Active Circle BG Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/general.php:137
+msgid "Choose button hover background color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/header.php:56
+msgid "Enable Header Sticky"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/header.php:66
+msgid "Enable transparent menu"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/header.php:84
+msgid "Responsive Menu"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/header.php:87
+msgid "Responsive Menu Resolution"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/header.php:93
+msgid "Header Nav Right"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/header.php:100
+msgid "Search On/Off"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/header.php:108
+msgid "Canvas Menu On/Off"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/header.php:115
+msgid "Button On/Off"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/header.php:122
+msgid "Button Label"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/header.php:123
+msgid "Let’s Chat"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/header.php:130
+msgid "Button Link"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/header.php:139
+msgid "Button Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/header.php:149
+msgid "Button BG Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/header.php:159
+msgid "Button Border"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/header.php:166
+#: includes/libs/framework/theme-options/options-file/style.php:296
+#: includes/libs/framework/theme-options/options-file/style.php:321
+msgid "Button Border Radius"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/header.php:176
+msgid "Button Hover Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/header.php:186
+msgid "Button Hover BG Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/header.php:196
+msgid "Button Hover Border"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/header.php:210
+msgid "Header Background Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/header.php:211
+msgid "You can change header background color."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/header.php:242
+msgid "Menu Dropdown Text Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/header.php:250
+msgid "Menu Dropdown Text Hover Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/header.php:267
+msgid "Sticky Header Background Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/header.php:268
+msgid "You can change sticky header background color."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/header.php:310
+#: includes/libs/framework/theme-options/options-file/header.php:316
+msgid "Logo"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/header.php:318
+#: includes/libs/framework/theme-options/options-file/header.php:326
+msgid "Upload your Logo for the header"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/header.php:324
+msgid "Transparent Header Logo"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/header.php:353
+msgid "Upload Retina logo for sticky header. This should be your Logo in double size (If your logo is 100 x 20px, it should be 200 x 40px)"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/header.php:361
+#: includes/libs/framework/theme-options/options-file/header.php:367
+msgid "Mobile Logo"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/header.php:368
+msgid "Upload logo for mobile menu."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/header.php:375
+msgid "Mobile Retina Logo @2x"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/header.php:377
+msgid "Upload Retina logo for  mobile menu. This should be your Logo in double size (If your logo is 100 x 20px, it should be 200 x 40px)"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/page-header.php:3
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:16
+msgid "Page Header"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/page-header.php:9
+msgid " Page Header Settings"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/page-header.php:15
+#: includes/libs/framework/theme-options/options-file/style.php:10
+msgid "Page Header Settings"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/page-header.php:24
+#: includes/libs/framework/theme-options/options-file/page-header.php:115
+#: includes/libs/framework/theme-options/options-file/page-header.php:231
+#: includes/libs/framework/theme-options/options-file/page-header.php:327
+msgid "Page Header Enable"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/page-header.php:32
+#: includes/libs/framework/theme-options/options-file/page-header.php:127
+#: includes/libs/framework/theme-options/options-file/page-header.php:238
+msgid "Breadcrumbs Enable"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/page-header.php:48
+#: includes/libs/framework/theme-options/options-file/page-header.php:143
+#: includes/libs/framework/theme-options/options-file/page-header.php:254
+#: includes/libs/framework/theme-options/options-file/page-header.php:343
+msgid "Banner Height"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/page-header.php:61
+msgid "Archive Page Title"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/page-header.php:62
+#: includes/libs/framework/theme-options/options-file/page-header.php:69
+#: includes/libs/framework/theme-options/options-file/page-header.php:170
+#: includes/libs/framework/theme-options/options-file/page-header.php:268
+#: includes/libs/framework/theme-options/options-file/page-header.php:357
+msgid "Set the default title for the page header"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/page-header.php:68
+msgid "Details Page Title"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/page-header.php:101
+#: includes/libs/framework/theme-options/options-file/page.php:13
+msgid "Page"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/page-header.php:198
+#: includes/libs/framework/theme-options/options-file/page-header.php:294
+#: includes/libs/framework/theme-options/options-file/page-header.php:383
+msgid "Title Font Size"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/page-header.php:225
+msgid "Search"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/page-header.php:267
+#: includes/libs/framework/theme-options/options-file/page-header.php:356
+msgid "Default Title"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/page-header.php:321
+msgid "404"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/page.php:21
+msgid "Manages the position of the sidebar for page."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/social-links.php:3
+msgid "Social Link"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/social-links.php:5
+#: includes/libs/framework/theme-options/options-file/social-links.php:12
+#: includes/libs/framework/theme-options/options-file/social-links.php:57
+msgid "This social profiles will display in your whole site."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/social-links.php:11
+msgid "Social links"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/social-links.php:13
+msgid "Add New"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/social-links.php:19
+#: includes/libs/framework/theme-options/widgets/recent-post.php:58
+msgid "Name"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/social-links.php:24
+msgid "Url"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/social-links.php:42
+msgid "Twitter"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/social-links.php:48
+msgid "Dribbble"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/style.php:21
+msgid "Body Background"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/style.php:30
+msgid "Body"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/style.php:42
+msgid "Body Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/style.php:50
+msgid "Subheading Title"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/style.php:70
+msgid "Primary Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/style.php:71
+msgid "Main Color Scheme"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/style.php:109
+msgid "Secondary Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/style.php:110
+msgid "Secondary Color Scheme"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/style.php:129
+msgid "Heading"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/style.php:135
+msgid "Heading H1"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/style.php:145
+msgid "Heading H2"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/style.php:155
+msgid "Heading H3"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/style.php:165
+msgid "Heading H4"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/style.php:175
+msgid "Heading H5"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/style.php:186
+msgid "Heading H6"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/style.php:250
+msgid "Background Secondary Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/style.php:333
+msgid "Link Color Style"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/style.php:348
+msgid "Link Hover Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/style.php:356
+msgid "Form"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/style.php:363
+msgid "Form Typography"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/style.php:364
+msgid "Set the typography for the comment form fields."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/style.php:376
+msgid "Placeholder Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/style.php:387
+msgid "Set the background color for the single post."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/style.php:396
+msgid "Focus Background Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/style.php:397
+msgid "Set the background color for the single post on focus."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/style.php:407
+msgid "Set the border color for the single post."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/style.php:417
+msgid "Set the border color for the single post on focus."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:4
+msgid "Woocommerce"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:10
+msgid "Archive"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:21
+msgid "Page Title"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:23
+msgid "Shop"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:29
+msgid "Banner Image"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:32
+msgid "Upload shop banner image"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:39
+msgid "Page Layout"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:60
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:253
+msgid "Column"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:72
+msgid "Archive Style"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:79
+msgid "Product Style"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:82
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:137
+msgid "One"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:83
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:138
+msgid "Two"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:91
+msgid "Shop Archive Sidebar Width"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:103
+msgid "Shop Archive Sidebar Side Gap"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:126
+msgid "Product Per page"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:134
+msgid "Pagination Style"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:146
+msgid "Pagination Type"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:160
+msgid "Single"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:167
+msgid "Show Return Policy"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:175
+msgid "Return Policy Text"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:176
+msgid "You have 15 days return facility."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:184
+msgid "Show Delivery Time"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:192
+msgid "Delivery Time Text"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:193
+msgid "Delivers in: 3-7 Working Days"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:201
+msgid "Show Payment Accept Image"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:209
+msgid "Payment Title"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:210
+msgid "We accept Credit/Debit card, Apple pay, Gpay, PayPal and more.."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:212
+msgid "Enter your payment name"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:220
+msgid "Payment Logo"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:222
+msgid "Upload your payment logo"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:229
+msgid "Show Gallery Arrow"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:236
+msgid "Show Tab Content Heading"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:241
+msgid "Related Product Setting"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:247
+msgid "Related Post Show/Hide"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:265
+msgid "Related Post Tittle"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:267
+msgid "You Might Also Like"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:274
+msgid "Related product Per Page"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:289
+msgid "Shop Page"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:295
+msgid "Product Listing Page Background Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:308
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:716
+msgid "Allow your users to choose the padding they want of content area (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:322
+msgid "Allow your users to choose the padding they want of header area (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:336
+msgid "Allow your users to choose the margin they want of header area (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:350
+msgid "Allow your users to choose the padding they want of content grid (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:365
+msgid "Column Gap"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:366
+msgid "Set column gap for the post title (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:381
+msgid "Row Gap"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:382
+msgid "Set row gap for the post title (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:407
+msgid "Product Page Heading"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:443
+msgid "Product Page Button"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:568
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1333
+msgid "Wishlist Button"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:695
+msgid "Product Single Page Style"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:702
+msgid "Single Product Page Background Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:749
+msgid "Product Marquee Section Background Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:758
+msgid "Product Marquee Section Text Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:767
+msgid "Product Marquee Separator Icon"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:849
+msgid "Pick a description typography option with each property (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:863
+msgid "Pick a description heading color (or) Leave it to apply theme default."
+msgstr ""
+
+#. translators: %s: Quantity.
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:877
+#: woocommerce/global/quantity-input.php:34
+msgid "Quantity"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:883
+msgid "Pick a quantity heading typography option with each property (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:897
+msgid "Pick a quantity heading color (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:911
+msgid "Quantity Button"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:940
+msgid "Text Hover Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1036
+msgid "Product Slider"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1042
+msgid "Pick a Bg color for product slider arrow (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1050
+msgid "Background Hover Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1051
+msgid "Pick a Bg hover color for product slider arrow (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1059
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1069
+msgid "Pick a icon color for product slider arrow icon (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1068
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1156
+msgid "Icon Hover Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1120
+msgid "Tab Slider"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1125
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1135
+msgid "Pick a Bg color for product tab slider arrow (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1134
+msgid "BG Hover Color"
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1145
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1157
+msgid "Pick a icon color for product tab slider arrow icon (or) Leave it to apply theme default."
+msgstr ""
+
+#: includes/libs/framework/theme-options/options-file/woocommerce.php:1208
+msgid "Cart Button"
+msgstr ""
+
+#: includes/libs/framework/theme-options/widgets/recent-post.php:9
+msgid "Saasiva Posts"
+msgstr ""
+
+#: includes/libs/framework/theme-options/widgets/recent-post.php:11
+msgid "Place the Recent Posts widget in the sidebar."
+msgstr ""
+
+#: includes/libs/framework/theme-options/widgets/recent-post.php:32
+msgid "Title Limit"
+msgstr ""
+
+#: includes/libs/framework/theme-options/widgets/recent-post.php:43
+msgid "ASC"
+msgstr ""
+
+#: includes/libs/framework/theme-options/widgets/recent-post.php:44
+msgid "DESC"
+msgstr ""
+
+#: includes/libs/framework/theme-options/widgets/recent-post.php:53
+msgid "Order By"
+msgstr ""
+
+#: includes/libs/framework/theme-options/widgets/recent-post.php:56
+msgid "ID"
+msgstr ""
+
+#: includes/libs/framework/theme-options/widgets/recent-post.php:59
+msgid "Date"
+msgstr ""
+
+#: includes/libs/framework/theme-options/widgets/recent-post.php:60
+msgid "Random"
+msgstr ""
+
+#: includes/libs/framework/theme-options/widgets/recent-post.php:61
+msgid "Menu Order"
+msgstr ""
+
+#: includes/libs/framework/theme-options/widgets/recent-post.php:130
+msgid "No recent posts found."
+msgstr ""
+
+#: includes/libs/framework/theme-options/widgets/social-links.php:11
+msgid "Place the Social Links widget in the sidebar."
+msgstr ""
+
+#: includes/libs/framework/theme-options/widgets/social-links.php:23
+msgid "Show Social Links"
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:477
+msgid "Something went wrong. Please refresh the page and try again!"
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:638
+msgid "Please define default parameters in the form of an array."
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:643
+msgid "Please define an SVG icon filename."
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:790
+msgid "License"
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:812
+msgid "Ready"
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:928
+#: includes/libs/importer/class-merlin.php:1037
+msgid "The welcome step has been displayed"
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:942
+msgid "System Health Check"
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:1136
+msgid "The license activation step has been displayed"
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:1209
+msgid "The child theme installation step has been displayed"
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:1300
+msgid "req"
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:1340
+msgid "The plugin installation step has been displayed"
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:1388
+msgid "Select Demo"
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:1426
+msgid "The content import step has been displayed"
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:1507
+msgid "The final step has been displayed"
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:1586
+msgid "The existing child theme was activated"
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:1604
+msgid "The newly generated child theme was activated"
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:1627
+msgid "Yikes! The theme activation failed. Please try again or contact support."
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:1636
+msgid "Please add your license key before attempting to activate one."
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:1649
+msgid "The license activation was performed with the following results"
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:1696
+#: includes/libs/importer/class-merlin.php:1737
+msgid "An error occurred, please try again."
+msgstr ""
+
+#. translators: Expiration date
+#: includes/libs/importer/class-merlin.php:1709
+#, php-format
+msgid "Your license key expired on %s."
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:1715
+msgid "Your license key has been disabled."
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:1719
+msgid "This appears to be an invalid license key. Please try again or contact support."
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:1724
+msgid "Your license is not active for this URL."
+msgstr ""
+
+#. translators: EDD Item Name
+#: includes/libs/importer/class-merlin.php:1729
+#, php-format
+msgid "This appears to be an invalid license key for %s."
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:1733
+msgid "Your license key has reached its activation limit."
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:1829
+msgid "The child theme functions.php content was generated"
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:1861
+msgid "The child theme style.css content was generated"
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:1896
+msgid "The child theme screenshot was copied to the child theme, with the following result"
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:1898
+msgid "The child theme screenshot was not generated, because of these results"
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:1928
+msgid "Activating"
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:1944
+msgid "Updating"
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:1960
+#: includes/libs/importer/class-merlin.php:1976
+#: includes/libs/importer/class-merlin.php:2209
+#: includes/libs/importer/class-merlin.php:2222
+#: includes/libs/importer/class-merlin.php:2235
+#: includes/libs/importer/class-merlin.php:2248
+#: includes/libs/importer/class-merlin.php:2261
+#: includes/libs/importer/class-merlin.php:2275
+#: includes/libs/importer/class-merlin.php:2289
+#: includes/libs/importer/class-merlin.php:2335
+msgid "Installing"
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:1968
+msgid "A plugin with the following data will be processed"
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:1980
+msgid "A plugin with the following data was processed"
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:1989
+#: includes/libs/importer/class-merlin.php:2210
+#: includes/libs/importer/class-merlin.php:2223
+#: includes/libs/importer/class-merlin.php:2236
+#: includes/libs/importer/class-merlin.php:2249
+#: includes/libs/importer/class-merlin.php:2262
+#: includes/libs/importer/class-merlin.php:2276
+#: includes/libs/importer/class-merlin.php:2290
+msgid "Success"
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:2013
+msgid "The content importer AJAX call failed to start, because of incorrect data"
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:2018
+msgid "Invalid content!"
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:2029
+msgid "The content import AJAX call will be executed with this import data"
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:2071
+msgid "The content import AJAX call failed with this passed data"
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:2082
+msgid "Error"
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:2097
+msgid "The content importer AJAX call for retrieving total content import items failed to start, because of incorrect data."
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:2102
+msgid "Invalid data!"
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:2207
+msgid "Demo content data."
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:2208
+#: includes/libs/importer/class-merlin.php:2221
+#: includes/libs/importer/class-merlin.php:2234
+#: includes/libs/importer/class-merlin.php:2247
+#: includes/libs/importer/class-merlin.php:2260
+#: includes/libs/importer/class-merlin.php:2274
+#: includes/libs/importer/class-merlin.php:2288
+msgid "Pending"
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:2219
+msgid "Widgets"
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:2220
+msgid "Sample widgets data."
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:2232
+msgid "Revolution Slider"
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:2233
+msgid "Sample Revolution sliders data."
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:2245
+msgid "Options"
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:2246
+msgid "Sample theme options data."
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:2258
+msgid "Redux Options"
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:2259
+msgid "Redux framework options."
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:2272
+msgid "Codestar Options"
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:2273
+msgid "Codestar framework options."
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:2286
+msgid "After import setup"
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:2287
+msgid "After import setup."
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:2318
+msgid "The revolution slider import was executed"
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:2357
+msgid "The home page was set"
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:2367
+msgid "The blog page was set"
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:2383
+msgid "The Hello world post status was set to draft"
+msgstr ""
+
+#: includes/libs/importer/class-merlin.php:2409
+msgid "This predefined demo import does not have the name parameter: import_file_name"
+msgstr ""
+
+#: includes/libs/importer/importer/Importer.php:55
+msgid "The XMLReader class is missing! Please install the XMLReader PHP extension on your server"
+msgstr ""
+
+#: includes/libs/importer/importer/Importer.php:68
+msgid "Could not open the XML file for parsing!"
+msgstr ""
+
+#: includes/libs/importer/importer/Importer.php:248
+msgid "Content import start error: "
+msgstr ""
+
+#: includes/libs/importer/importer/Importer.php:280
+#: includes/libs/importer/importer/WXRImporter.php:173
+#: includes/libs/importer/importer/WXRImporter.php:291
+#: includes/libs/importer/importer/WXRImporter.php:364
+#, php-format
+msgid "This WXR file (version %s) is newer than the importer (version %s) and may not be supported. Please consider updating."
+msgstr ""
+
+#: includes/libs/importer/importer/Importer.php:504
+msgid "New AJAX call!"
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:135
+msgid "Could not open the file for parsing"
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:514
+msgid "The file does not exist, please try again."
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:577
+msgid "Invalid author mapping"
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:678
+msgid "Cannot import auto-draft posts"
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:770
+#, php-format
+msgid "Failed to import \"%s\": Invalid post type %s"
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:780
+#, php-format
+msgid "%s \"%s\" already exists."
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:858
+#, php-format
+msgid "Skipping attachment \"%s\", fetching attachments disabled"
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:872
+#, php-format
+msgid "Failed to import \"%s\" (%s)"
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:904
+#: includes/libs/importer/importer/WXRImporter.php:1823
+#, php-format
+msgid "Imported \"%s\" (%s)"
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:909
+#, php-format
+msgid "Post %d remapped to %d"
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:949
+#, php-format
+msgid "Failed to import term: %s - %s"
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:1095
+msgid "Invalid file type"
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:1594
+#, php-format
+msgid "Failed to import user \"%s\""
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:1615
+#, php-format
+msgid "Imported user \"%s\""
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:1619
+#, php-format
+msgid "User %d remapped to %d"
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:1784
+#, php-format
+msgid "Failed to import %s %s"
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:1828
+#, php-format
+msgid "Term %d remapped to %d"
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:1887
+#, php-format
+msgid "Failed to add metakey: %s, metavalue: %s to term_id: %d"
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:1896
+#, php-format
+msgid "Meta for term_id %d : %s => %s ; successfully added!"
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:1948
+#, php-format
+msgid "Remote server returned %1$d %2$s for %3$s"
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:1970
+msgid "Zero size file downloaded"
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:1976
+#, php-format
+msgid "Remote file is too large, limit is %s"
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:2001
+#, php-format
+msgid "Running post-processing for post %d"
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:2014
+#, php-format
+msgid "Could not find the post parent for \"%s\" (post #%d)"
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:2019
+#, php-format
+msgid "Post %d was imported with parent %d, but could not be found"
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:2033
+#, php-format
+msgid "Could not find the author for \"%s\" (post #%d)"
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:2038
+#, php-format
+msgid "Post %d was imported with author \"%s\", but could not be found"
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:2064
+#, php-format
+msgid "Post %d was marked for post-processing, but none was required."
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:2075
+#, php-format
+msgid "Could not update \"%s\" (post #%d) with mapped data"
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:2120
+#, php-format
+msgid "Could not find the menu object for \"%s\" (post #%d)"
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:2125
+#, php-format
+msgid "Post %d was imported with object \"%d\" of type \"%s\", but could not be found"
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:2147
+#, php-format
+msgid "Could not find the comment parent for comment #%d"
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:2151
+#, php-format
+msgid "Comment %d was imported with parent %d, but could not be found"
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:2165
+#, php-format
+msgid "Could not find the author for comment #%d"
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:2169
+#, php-format
+msgid "Comment %d was imported with author %d, but could not be found"
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:2186
+#, php-format
+msgid "Could not update comment #%d with mapped data"
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:2217
+#, php-format
+msgid "Faulty term_id provided in terms-to-be-remapped array %s"
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:2227
+#, php-format
+msgid "No taxonomy provided in terms-to-be-remapped array for term #%d"
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:2237
+#, php-format
+msgid "No parent_slug identified in remapping-array for term: %d"
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:2245
+#, php-format
+msgid "The term(%d)\"s parent_slug (%s) is not found in the remapping-array."
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:2259
+#, php-format
+msgid "No data returned by get_term_by for term_id #%d"
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:2278
+#, php-format
+msgid "Could not update \"%s\" (term #%d) with mapped data"
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:2288
+#, php-format
+msgid "Term %d was successfully updated with parent %d"
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:2323
+msgid "Starting remapping of featured images"
+msgstr ""
+
+#: includes/libs/importer/importer/WXRImporter.php:2332
+#, php-format
+msgid "Remapping featured image ID %d to new ID %d for post ID %d"
+msgstr ""
+
+#: includes/libs/importer/includes/class-merlin-customizer-importer.php:30
+msgid "The customizer import has finished successfully"
+msgstr ""
+
+#: includes/libs/importer/includes/class-merlin-customizer-importer.php:57
+#, php-format
+msgid "Error: The customizer import file is missing! File path: %s"
+msgstr ""
+
+#: includes/libs/importer/includes/class-merlin-customizer-importer.php:70
+msgid "Error: The customizer import file does not have any content in it. Please make sure to use the correct customizer import file."
+msgstr ""
+
+#: includes/libs/importer/includes/class-merlin-customizer-importer.php:80
+msgid "Error: The customizer import file is not in a correct format. Please make sure to use the correct customizer import file."
+msgstr ""
+
+#: includes/libs/importer/includes/class-merlin-customizer-importer.php:86
+msgid "Error: The customizer import file is not suitable for current theme. You can only import customizer settings for the same theme or a child theme."
+msgstr ""
+
+#: includes/libs/importer/includes/class-merlin-downloader.php:49
+msgid "The file was not able to save to disk, while trying to download it"
+msgstr ""
+
+#: includes/libs/importer/includes/class-merlin-downloader.php:66
+msgid "Missing URL for downloading a file!"
+msgstr ""
+
+#: includes/libs/importer/includes/class-merlin-downloader.php:84
+#, php-format
+msgid "An error occurred while fetching file from: %1$s%2$s%3$s!%4$sReason: %5$s - %6$s."
+msgstr ""
+
+#: includes/libs/importer/includes/class-merlin-redux-importer.php:32
+msgid "The Redux Framework data was imported"
+msgstr ""
+
+#: includes/libs/importer/includes/class-merlin-widget-importer.php:72
+msgid "Error: Widget import file could not be found."
+msgstr ""
+
+#: includes/libs/importer/includes/class-merlin-widget-importer.php:83
+msgid "Error: Widget import file does not have any content in it."
+msgstr ""
+
+#: includes/libs/importer/includes/class-merlin-widget-importer.php:105
+msgid "Error: Widget import data could not be read. Please try a different file."
+msgstr ""
+
+#: includes/libs/importer/includes/class-merlin-widget-importer.php:144
+msgid "Sidebar does not exist in theme (moving widget to Inactive)"
+msgstr ""
+
+#: includes/libs/importer/includes/class-merlin-widget-importer.php:165
+msgid "Site does not support widget"
+msgstr ""
+
+#: includes/libs/importer/includes/class-merlin-widget-importer.php:198
+msgid "Widget already exists"
+msgstr ""
+
+#: includes/libs/importer/includes/class-merlin-widget-importer.php:256
+msgid "Imported"
+msgstr ""
+
+#: includes/libs/importer/includes/class-merlin-widget-importer.php:260
+msgid "Imported to Inactive"
+msgstr ""
+
+#: includes/libs/importer/includes/class-merlin-widget-importer.php:266
+msgid "No Title"
+msgstr ""
+
+#: includes/libs/importer/includes/class-merlin-widget-importer.php:328
+msgid "No results for widget import!"
+msgstr ""
+
+#: includes/libs/importer/loader.php:63
+msgid "Setup Wizard"
+msgstr ""
+
+#. translators: 1: Title Tag 2: Theme Name 3: Closing Title Tag
+#: includes/libs/importer/loader.php:66
+#, php-format
+msgid "%1$s%2$s Themes &lsaquo; Theme Setup: %3$s%4$s"
+msgstr ""
+
+#: includes/libs/importer/loader.php:67
+msgid "Return to the dashboard"
+msgstr ""
+
+#: includes/libs/importer/loader.php:68
+msgid "Disable this wizard"
+msgstr ""
+
+#: includes/libs/importer/loader.php:70
+msgid "Skip"
+msgstr ""
+
+#: includes/libs/importer/loader.php:71
+msgid "Next"
+msgstr ""
+
+#: includes/libs/importer/loader.php:72
+msgid "Start"
+msgstr ""
+
+#: includes/libs/importer/loader.php:73
+msgid "Cancel"
+msgstr ""
+
+#: includes/libs/importer/loader.php:77
+msgid "Import"
+msgstr ""
+
+#: includes/libs/importer/loader.php:79
+msgid "Later"
+msgstr ""
+
+#. translators: Theme Name
+#: includes/libs/importer/loader.php:82
+msgid "Activate Theme"
+msgstr ""
+
+#: includes/libs/importer/loader.php:83
+msgid "Activate Your Theme"
+msgstr ""
+
+#: includes/libs/importer/loader.php:84
+#, php-format
+msgid "Activate %s"
+msgstr ""
+
+#. translators: Theme Name
+#: includes/libs/importer/loader.php:86
+#, php-format
+msgid "%s is Activated"
+msgstr ""
+
+#. translators: Theme Name
+#: includes/libs/importer/loader.php:88
+msgid "Enter your license key to enable remote updates and theme support."
+msgstr ""
+
+#: includes/libs/importer/loader.php:89
+msgid "License key"
+msgstr ""
+
+#: includes/libs/importer/loader.php:90
+msgid "The theme is already registered, so you can go to the next step!"
+msgstr ""
+
+#: includes/libs/importer/loader.php:91
+msgid "Your theme is activated! Remote updates and theme support are enabled."
+msgstr ""
+
+#: includes/libs/importer/loader.php:92
+msgid "Need help?"
+msgstr ""
+
+#. translators: Theme Name
+#: includes/libs/importer/loader.php:95
+#, php-format
+msgid "Welcome to %s"
+msgstr ""
+
+#: includes/libs/importer/loader.php:96
+msgid "Hi. Welcome back"
+msgstr ""
+
+#: includes/libs/importer/loader.php:97
+msgid "This wizard will set up your theme, install plugins, and import content. It is optional & should take only a few minutes."
+msgstr ""
+
+#: includes/libs/importer/loader.php:98
+msgid "You may have already run this theme setup wizard. If you would like to proceed anyway, click on the \"Start\" button below."
+msgstr ""
+
+#: includes/libs/importer/loader.php:100
+msgid "Install Child Theme"
+msgstr ""
+
+#: includes/libs/importer/loader.php:101
+msgid "You're good to go!"
+msgstr ""
+
+#: includes/libs/importer/loader.php:102
+msgid "Let's build & activate a child theme so you may easily make theme changes."
+msgstr ""
+
+#: includes/libs/importer/loader.php:103
+msgid "Your child theme has already been installed and is now activated, if it wasn't already."
+msgstr ""
+
+#: includes/libs/importer/loader.php:104
+msgid "Learn about child themes"
+msgstr ""
+
+#: includes/libs/importer/loader.php:105
+msgid "Awesome. Your child theme has already been installed and is now activated."
+msgstr ""
+
+#: includes/libs/importer/loader.php:106
+msgid "Awesome. Your child theme has been created and is now activated."
+msgstr ""
+
+#: includes/libs/importer/loader.php:108
+#: includes/libs/tgmpa/class-tgma-config.php:42
+msgid "Install Plugins"
+msgstr ""
+
+#: includes/libs/importer/loader.php:109
+msgid "You're up to speed!"
+msgstr ""
+
+#: includes/libs/importer/loader.php:110
+msgid "Let's install some essential WordPress plugins to get your site up to speed."
+msgstr ""
+
+#: includes/libs/importer/loader.php:111
+msgid "The required WordPress plugins are all installed and up to date. Press \"Next\" to continue the setup wizard."
+msgstr ""
+
+#: includes/libs/importer/loader.php:112
+#: includes/libs/importer/loader.php:116
+msgid "Advanced"
+msgstr ""
+
+#: includes/libs/importer/loader.php:114
+msgid "Import Content"
+msgstr ""
+
+#: includes/libs/importer/loader.php:115
+msgid "Let's import content to your website, to help you get familiar with the theme."
+msgstr ""
+
+#: includes/libs/importer/loader.php:118
+msgid "You're Ready!"
+msgstr ""
+
+#. translators: Theme Author
+#: includes/libs/importer/loader.php:121
+#, php-format
+msgid "Your theme has been all set up. Enjoy your new theme by %s."
+msgstr ""
+
+#: includes/libs/importer/loader.php:122
+msgid "Extras"
+msgstr ""
+
+#: includes/libs/importer/loader.php:123
+msgid "View your website"
+msgstr ""
+
+#: includes/libs/importer/loader.php:124
+msgid "5 Star For Project Genesis"
+msgstr ""
+
+#: includes/libs/importer/loader.php:125
+msgid "Get GP Theme Support"
+msgstr ""
+
+#: includes/libs/importer/merlin-filters.php:95
+msgid "Content Creator"
+msgstr ""
+
+#: includes/libs/importer/merlin-filters.php:105
+#: includes/libs/importer/merlin-filters.php:121
+#: includes/libs/importer/merlin-filters.php:136
+#: includes/libs/importer/merlin-filters.php:151
+msgid "After you import this demo, you will have to setup the slider separately."
+msgstr ""
+
+#: includes/libs/importer/merlin-filters.php:110
+msgid "Personal Portfolio"
+msgstr ""
+
+#: includes/libs/importer/merlin-filters.php:126
+msgid "Resume CV"
+msgstr ""
+
+#: includes/libs/importer/merlin-filters.php:141
+msgid "Saas Startup"
+msgstr ""
+
+#: includes/libs/tgmpa/class-tgma-config.php:41
+msgid "Install Required Plugins"
+msgstr ""
+
+#: includes/libs/tgmpa/class-tgma-config.php:43
+#, php-format
+msgid "Installing Plugin: %s"
+msgstr ""
+
+#: includes/libs/tgmpa/class-tgma-config.php:44
+msgid "Something went wrong with the plugin API."
+msgstr ""
+
+#: includes/libs/tgmpa/class-tgma-config.php:45
+#, php-format
+msgid "The theme requires the following plugin(s): %1$s."
+msgstr ""
+
+#: includes/libs/tgmpa/class-tgma-config.php:46
+#, php-format
+msgid "The theme recommends the following plugin(s): %1$s."
+msgstr ""
+
+#: includes/libs/tgmpa/class-tgma-config.php:47
+#, php-format
+msgid "Sorry, but you do not have the correct permissions to install the %s plugin(s). Contact the administrator of this site for help on getting the plugin installed."
+msgstr ""
+
+#: includes/libs/tgmpa/class-tgma-config.php:48
+#, php-format
+msgid "The following required plugin(s) is currently inactive: %1$s."
+msgstr ""
+
+#: includes/libs/tgmpa/class-tgma-config.php:49
+#, php-format
+msgid "The following recommended plugin(s) is currently inactive: %1$s."
+msgstr ""
+
+#: includes/libs/tgmpa/class-tgma-config.php:50
+#, php-format
+msgid "Sorry, but you do not have the correct permissions to activate the %s plugin(s). Contact the administrator of this site for help on getting the plugin activated."
+msgstr ""
+
+#: includes/libs/tgmpa/class-tgma-config.php:51
+#, php-format
+msgid "The following plugin(s) needs to be updated to its latest version to ensure maximum compatibility with this theme: %1$s."
+msgstr ""
+
+#: includes/libs/tgmpa/class-tgma-config.php:52
+#, php-format
+msgid "Sorry, but you do not have the correct permissions to update the %s plugin(s). Contact the administrator of this site for help on getting the plugin updated."
+msgstr ""
+
+#: includes/libs/tgmpa/class-tgma-config.php:53
+msgid "Go to plugin instalation"
+msgstr ""
+
+#: includes/libs/tgmpa/class-tgma-config.php:54
+msgid "Go to plugin activation panel"
+msgstr ""
+
+#: includes/libs/tgmpa/class-tgma-config.php:55
+msgid "Return to _themename plugins panel"
+msgstr ""
+
+#: includes/libs/tgmpa/class-tgma-config.php:56
+msgid "Plugin activated successfully."
+msgstr ""
+
+#: includes/libs/tgmpa/class-tgma-config.php:57
+#, php-format
+msgid "All plugins installed and activated successfully. %s"
+msgstr ""
+
+#: includes/libs/tgmpa/class-tgma-config.php:58
+msgid "updated"
+msgstr ""
+
+#: includes/libs/updater/pluginupdater/class-pl-updater.php:269
+#, php-format
+msgid "More information about %s"
+msgstr ""
+
+#: includes/libs/updater/pluginupdater/view/_plugins_view.php:119
+msgid "Deactive"
+msgstr ""
+
+#: includes/libs/updater/pluginupdater/view/_plugins_view.php:123
+msgid "Active"
+msgstr ""
+
+#: includes/libs/updater/pluginupdater/view/_plugins_view.php:207
+msgid "Update to "
+msgstr ""
+
+#: includes/libs/updater/themeupdater/view/_update-status.php:42
+msgid "Install Update"
+msgstr ""
+
+#: includes/libs/updater/themeupdater/view/_update-status.php:62
+msgid "#"
+msgstr ""
+
+#: includes/libs/updater/themeupdater/view/_update-status.php:64
+msgid "Version"
+msgstr ""
+
+#: includes/libs/updater/themeupdater/view/_update-status.php:65
+msgid "Actions"
+msgstr ""
+
+#: includes/theme-actions.php:144
+msgid "None"
+msgstr ""
+
+#: page.php:36
+msgid "Read more!"
+msgstr ""
+
+#: page.php:37
+msgid "Pages"
+msgstr ""
+
+#: search.php:61
+#: template-parts/contents/content-none.php:14
+msgid "Nothing Found"
+msgstr ""
+
+#: search.php:67
+#: template-parts/contents/content-none.php:36
+msgid "Sorry, but nothing matched your search terms. Please try again with some different keywords."
+msgstr ""
+
+#: search.php:82
+#: search.php:97
+msgid "Take me home"
+msgstr ""
+
+#: search.php:87
+#: template-parts/contents/content-none.php:44
+msgid "It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps searching can help."
+msgstr ""
+
+#. translators: 1: link to WP admin new post page.
+#: template-parts/contents/content-none.php:23
+#, php-format
+msgid "Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr ""
+
+#: template-parts/header/header-main.php:122
+msgid "Add Menu"
+msgstr ""
+
+#: template-parts/header/partials/nav-right.php:13
+msgid "View your shopping cart"
+msgstr ""
+
+#: template-parts/header/partials/nav-right.php:13
+msgid "Cart "
+msgstr ""
+
+#: template-parts/page-header/page-header.php:69
+#, php-format
+msgid "Search Results for: %s"
+msgstr ""
+
+#: template-parts/page-header/page-header.php:108
+msgid "Search results"
+msgstr ""
+
+#: template-parts/page-header/page-header.php:110
+msgid "Project"
+msgstr ""
+
+#. translators: %s: Quantity.
+#: woocommerce/global/quantity-input.php:34
+#, php-format
+msgid "%s quantity"
+msgstr ""
+
+#: woocommerce/global/quantity-input.php:49
+msgctxt "product quantity input tooltip"
+msgid "Qty"
+msgstr ""
+
+#: woocommerce/loop/no-products-found.php:22
+msgid "No products were found matching your selection."
+msgstr ""
+
+#: woocommerce/loop/orderby.php:27
+msgid "Sort by"
+msgstr ""
+
+#: woocommerce/loop/orderby.php:35
+msgid "Shop order"
+msgstr ""
+
+#: woocommerce/loop/pagination.php:31
+msgid "Product Pagination"
+msgstr ""
+
+#: woocommerce/loop/sale-flash.php:27
+msgid "Sale!"
+msgstr ""
+
+#. translators: %1$s: Product name. %2$s: Sale price. %3$s: Regular price
+#: woocommerce/single-product/add-to-cart/grouped.php:72
+#, php-format
+msgid "Buy one of %1$s on sale for %2$s, original price was %3$s"
+msgstr ""
+
+#. translators: %1$s: Product name. %2$s: Product price
+#: woocommerce/single-product/add-to-cart/grouped.php:80
+#, php-format
+msgid "Buy one of %1$s for %2$s"
+msgstr ""
+
+#: woocommerce/single-product/photoswipe.php:35
+msgid "Zoom in/out"
+msgstr ""
+
+#: woocommerce/single-product/photoswipe.php:36
+msgid "Toggle fullscreen"
+msgstr ""
+
+#: woocommerce/single-product/photoswipe.php:37
+msgid "Share"
+msgstr ""
+
+#: woocommerce/single-product/photoswipe.php:38
+msgid "Close (Esc)"
+msgstr ""
+
+#: woocommerce/single-product/photoswipe.php:50
+msgid "Previous (arrow left)"
+msgstr ""
+
+#: woocommerce/single-product/photoswipe.php:51
+msgid "Next (arrow right)"
+msgstr ""
+
+#: woocommerce/single-product/product-image.php:52
+msgid "Awaiting product image"
+msgstr ""
+
+#: woocommerce/single-product/review-meta.php:27
+msgid "Your review is awaiting approval"
+msgstr ""
+
+#: woocommerce/single-product/review-meta.php:37
+msgid "verified owner"
+msgstr ""
+
+#: woocommerce/single-product/short-description.php:33
+msgid "Description:"
+msgstr ""
+
+#: woocommerce/single-product/tabs/additional-information.php:22
+msgid "Additional information"
+msgstr ""

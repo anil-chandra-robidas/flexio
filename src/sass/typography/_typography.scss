@@ -1,0 +1,21 @@
+@use "sass:meta";
+@use "../variables-site/colors";
+@use "../variables-site/typography";
+
+body,
+button,
+input,
+select,
+optgroup,
+textarea {
+  color: colors.$color__text-main;
+  font-family: typography.$font__main;
+  font-size: 16px;
+  line-height: typography.$font__line-height-body;
+}
+
+@include meta.load-css("links");
+
+@include meta.load-css("headings");
+
+@include meta.load-css("copy");

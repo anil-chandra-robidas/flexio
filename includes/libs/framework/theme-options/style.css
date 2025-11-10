@@ -1,0 +1,44 @@
+/*.csf-theme-light .csf-field-button_set .csf--active:hover,*/
+/*.csf-theme-light .csf-field-button_set .csf--active,*/
+/*.csf-theme-light .csf-buttons .csf-save,*/
+/*.csf-theme-light .csf-buttons .csf-save:hover,*/
+/*.csf-theme-light .csf-field-media .button,*/
+/*.csf-theme-light .csf-field-media .button:hover,*/
+/*.wp-core-ui .csf-theme-light .button-primary,*/
+/*.csf-field-switcher .csf--active,*/
+/*.csf-theme-light .csf-field-switcher .csf--switcher,*/
+/*.csf-field-button_set .csf--active,*/
+/*.csf-field-gallery .button,*/
+/*.csf-field-media .hidden+.button,*/
+/*.csf-field-button_set .csf--active:hover,*/
+/*.csf-field-button_set .csf--active {*/
+/*  border-color: #191919;*/
+/*  background-color: #191919;*/
+/*}*/
+
+/*.csf-theme-light .csf-buttons .csf-reset-section,*/
+/*.csf-theme-light .csf-buttons .csf-reset-section:hover {*/
+/*  border-color: #191919;*/
+/*  color: #191919;*/
+/*  background: transparent;*/
+/*}*/
+
+
+/*.csf-theme-light .wp-picker-container .wp-color-result-text {*/
+/*  background: transparent;*/
+/*  border-radius: 0;*/
+/*  border-left: 1px solid transparent;*/
+/*  color: #191919;*/
+/*}*/
+
+/*.csf-theme-light .csf-field-switcher .csf--switcher {*/
+/*  width: 100px;*/
+/*}*/
+
+/*.csf-section-title {*/
+/*  display: block !important;*/
+/*}*/
+
+/*body:not(.tc-post-metabox) .csf-nav .single-nav {*/
+/*  display: none !important;*/
+/*}*/

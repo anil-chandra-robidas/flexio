@@ -1,0 +1,155 @@
+@use "../../variables-site/colors";
+@use "../../variables-site/typography";
+
+.pagination-wrapper {
+	margin-top: 30px;
+}
+
+#post-pagination {
+
+	.blog-archive-wrapper & {
+		margin-top: 94px;
+		text-align: center;
+	}
+
+	.page-numbers {
+		margin: 0;
+		padding: 0;
+		list-style: none;
+		display: flex;
+		justify-content: center;
+		gap: 8px;
+
+		li {
+			display: inline-block;
+
+			a,
+			span {
+				display: inline-flex;
+				align-items: center;
+				justify-content: center;
+				height: 56px;
+				width: 56px;
+				border: 1px solid #E7E7E7;
+				color: #001659;
+				border-radius: 50%;
+				font-size: 16px;
+				font-weight: 700;
+				font-family: typography.$font__main;
+
+				&:hover,
+				.current {
+					background-color: colors.$color__theme;
+					border-color: colors.$color__theme;
+					color: #fff;
+
+					a {
+						color: #fff
+					}
+				}
+
+				&.current {
+					background-color: colors.$color__theme;
+					color: #fff;
+					border-color: colors.$color__theme;
+				}
+
+				&.next,
+				&.prev {
+					border: 0;
+					width: 30px;
+
+					&:hover {
+						background: transparent;
+						color: colors.$color__theme;
+					}
+				}
+			}
+
+			i {
+				font-size: 20px;
+			}
+
+		}
+	}
+
+}
+
+.woocommerce {
+
+	nav {
+		&.woocommerce-pagination {
+			margin-top: 95px;
+
+			ul {
+				margin: 0;
+				padding: 0;
+				list-style: none;
+				border: 0;
+				text-align: center;
+				display: flex;
+				gap: 8px;
+				justify-content: center;
+
+				li {
+					border: 0;
+
+					a.page-numbers:not(.next, .prev),
+					span {
+						display: inline-flex;
+						align-items: center;
+						justify-content: center;
+						height: 56px;
+						width: 56px;
+						font-size: 16px;
+						text-align: center;
+						overflow: hidden;
+						border: 1px solid #E7E7E7;
+						border-radius: 50%;
+						color: rgba(40, 39, 44, 0.72);
+						font-weight: 700;
+						transition: all 0.3s ease-in-out;
+
+						i {
+							font-size: 20px;
+							color: rgba(40, 39, 44, 0.72);
+						}
+
+						&.current,
+						&:hover {
+
+							background: colors.$color__theme;
+							border-color: colors.$color__theme;
+							color: colors.$color__white;
+
+							i {
+								color: colors.$color__white;
+							}
+
+						}
+					}
+
+
+					a {
+
+						&.prev,
+						&.next {
+							line-height: 42px;
+							color: rgba(40, 39, 44, 0.72);
+							font-size: 20px;
+
+							&:hover {
+								background: transparent !important;
+								svg {
+									path {
+										fill: #fff !important;
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,128 @@
+//archive page pagination
+.pagination-wrap {
+    @include flex(row, center);
+    margin-top: 0;
+    @media (max-width: 480px) {
+        margin: 2rem 0;
+    }
+    .page-numbers {
+        text-align: center;
+        padding: 1.6rem;
+        border-radius: 5px;
+        width: 4.8rem;
+        height: 4.8rem;
+        @include typo(1.6rem, 1, 600);
+        margin: 1rem;
+        background: $light-color;
+        color: $text-color;
+        text-decoration: none;
+        @media (max-width: 480px) {
+            width: 3rem;
+            height: 3rem;
+            font-size: 1.4rem;
+            padding: 0.8rem;
+        }
+        &.current {
+            color: $color__white;
+            background: $secondary-color;
+        }
+        i {
+            @include typo(1em, 0.8em);
+        }
+    }
+    a {
+        color: $text-color;
+        &:hover {
+            color: $text-color;
+            background: $color__white;
+            @include box-shadow;
+        }
+    }
+}
+
+//single page post navigation
+.post-navigation {
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    border: 1px solid $border-color;
+    @include flex( row, space-between );
+    padding: 2rem;
+    @media (max-width: 480px) {
+        @include flex( column, center );
+    }
+    .post-previous {
+        padding-right: 1rem;
+        @media (max-width: 480px) {
+            padding-right: 0;
+        }
+    }
+    .post-next {
+        padding-left: 1rem;
+        text-align: right;
+        border-left: 1px solid #cccccc;
+        @media (max-width: 480px) {
+            margin-top: 1.6rem;
+            border-left: 0;
+            padding-left: 0;
+        }
+    }
+    .post-previous,
+    .post-next {
+        flex-grow: 1;
+        width: calc(100% / 2);
+        @media (max-width: 480px) {
+            width: auto;
+        }
+        a {
+            text-decoration: none;
+            h3 {
+                color: $heading-color;
+                @include typo(2.2rem, 1.5);
+                @include transition;
+                word-wrap: break-word;
+                &:hover {
+                    color: $secondary-color;
+                }
+                @media (max-width: 480px) {
+                    font-size: 1.8rem;
+                    text-align: center;
+                }
+            }
+            span {
+                color: $text-color;
+                @include transition;
+                &:hover {
+                    color: $secondary-color;
+                }
+            }
+        }
+        @media (max-width: 480px) {
+            text-align: center;
+        }
+    }
+}
+
+.page-links {
+    span,
+    a {
+        line-height: 1.75;
+        margin: 0;
+        padding: 0;
+        width: 32px;
+        height: 32px;
+        display: inline-block;
+        text-align: center;
+        border-radius: 100%;
+    }
+    span {
+        background: $light-color;
+    }
+    a {
+        background: $secondary-color;
+        color: $color__white;
+        &:hover {
+            color: $color__white;
+            background: $primary-color;
+        }
+    }
+}

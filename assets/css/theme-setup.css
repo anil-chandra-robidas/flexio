@@ -1,0 +1,472 @@
+@keyframes btn-loading {
+    0% {
+        filter: blur(0)
+    }
+    to {
+        filter: blur(4px)
+    }
+}
+
+.dashboard-select-builder {
+    font-size: 14px
+}
+
+.merlin__body {
+    flex-wrap: wrap;
+    background-color: #f8f9fa;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.33em;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+    color: rgba(121, 121, 121, .6)
+}
+
+.merlin__body *, .merlin__body :after, .merlin__body :before {
+    box-sizing: border-box
+}
+
+.merlin__body h1, .merlin__body h2, .merlin__body h3, .merlin__body h4, .merlin__body h5, .merlin__body h6, .return-to-dashboard:hover {
+    color: #000
+}
+
+.merlin__body a:focus {
+    outline: 0;
+    box-shadow: none
+}
+
+.return-to-dashboard {
+    color: rgba(0, 0, 0, .3)
+}
+
+.merlin__content {
+    width: 840px;
+    max-width: none;
+    border-radius: 11px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, .05);
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.42em;
+    color: #797979
+}
+
+.merlin__content h1 {
+    font-size: 24px
+}
+
+.merlin__content--transition {
+    width: 95%;
+    margin: 35px auto
+}
+
+.merlin__content--transition > .icon:not(.icon--checkmark) {
+    width: 170px;
+    margin: 0 auto
+}
+
+.merlin__content--transition hr {
+    margin: 25px 0
+}
+
+body.exiting .merlin__content--transition {
+    transform: none;
+    filter: none;
+    opacity: 1;
+    transition: transform 500ms cubic-bezier(.694, 0, .335, 1), opacity 500ms cubic-bezier(.694, 0, .335, 1), filter 700ms cubic-bezier(.694, 0, .335, 1)
+}
+
+.merlin__content--content .merlin__content--steps {
+    margin-bottom: 2em
+}
+
+.merlin__content--content > main {
+    margin-top: 2em
+}
+
+.merlin__content--content .lqd-dsd-wrap .lqd-dsd-header, .merlin__content--content .lqd-dsd-wrap .lqd-dsd-menubard, .merlin__content--license .lqd-dsd-box-head-inner h4, .merlin__content--steps li a {
+    display: none
+}
+
+.merlin__content--welcome img {
+    margin-top: 1.5em
+}
+
+.merlin__content__footer {
+    display: flex;
+    margin: 0;
+    padding: 0 !important;
+    align-items: center;
+    justify-content: space-between;
+    padding-right: 30px !important;
+}
+
+.merlin__content__footer:after, .merlin__content__footer:before {
+    content: none
+}
+
+.merlin__builder-buttons {
+    font-size: 12px
+}
+
+.merlin__builder-buttons div {
+    padding: 3px 4px;
+    border-radius: 3em;
+    background-color: #f5f5f5;
+    color: #000
+}
+
+.merlin__builder-buttons div > span {
+    display: inline-block;
+    padding: .75em 4em
+}
+
+.merlin__builder-buttons p {
+    margin-bottom: 1em;
+    font-size: 14px
+}
+
+.merlin__button {
+    padding: 1em 2.15em;
+    border-radius: 2em;
+    background-color: rgba(0, 0, 0, .04);
+    font-size: 15px;
+    line-height: 1em;
+    color: #000;
+    transition: all .3s;
+    margin-top: 20px;
+}
+
+.merlin__button:hover {
+    animation: none;
+    background-color: #000;
+    color: #fff
+}
+
+.merlin__button:hover .chevron {
+    color: inherit
+}
+
+.merlin__button:hover .chevron::after, .merlin__button:hover .chevron:before {
+    background-color: currentColor
+}
+
+.merlin__button--next, .merlin__button--skip {
+    position: relative;
+    bottom: auto;
+    left: auto;
+    right: auto
+}
+
+.merlin__button--skip {
+    text-decoration: underline;
+    background-color: transparent !important
+}
+
+.merlin__button--skip:hover, .merlin__content--license-key a {
+    color: #000
+}
+
+.merlin__button--next {
+    margin-inline-start: auto
+}
+
+.merlin__button--knockout {
+    padding-right: 4em
+}
+
+.merlin__button--knockout .chevron {
+    right: 2em
+}
+
+.merlin__button .merlin__body.exiting, .merlin__button--loading {
+    animation: btn-loading 1s ease-out both alternate infinite !important;
+    pointer-events: none
+}
+
+.merlin__button .merlin__body.exiting .merlin__button--loading__text, .merlin__button--loading .merlin__button--loading__text {
+    filter: none;
+    opacity: 1
+}
+
+.merlin__content {
+    padding: 0 0 35px;
+    width: 900px
+}
+
+.merlin__content--license {
+    padding-bottom: 0;
+    background-image: url(../img/dashboard/key@2x.png);
+    background-size: 390px;
+    background-position: left 50%;
+    background-repeat: no-repeat
+}
+
+.merlin__content--license .lqd-dsd-box-head-inner {
+    padding-top: 0
+}
+
+.merlin__content--license .lqd-dsd-box-foot {
+    padding-bottom: 0
+}
+
+.merlin__content--license .lqd-dsd-register-radio {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px
+}
+
+.merlin__content--license .lqd-dsd-register-radio > p {
+    width: 100%
+}
+
+.merlin__content--license-key .lqd-dsd-box {
+    padding: 0;
+    margin: 0;
+    border-radius: 0;
+    box-shadow: none;
+    background: 0 0
+}
+
+.merlin__content--license-key .lqd-dsd-register-form {
+    padding: 0;
+    text-align: start
+}
+
+.merlin__content--license-key .lqd-dsd-register-form button[type=submit] {
+    margin-top: 30px
+}
+
+.merlin__content--steps {
+    display: flex;
+    padding: 20px;
+    /*margin: 0 -33px;*/
+    border-bottom: 1px solid rgba(112, 112, 112, .13);
+    font-size: 15px;
+    font-weight: 500;
+    color: rgba(24, 25, 30, .6);
+    /*gap: 20px;*/
+    margin-top: 0;
+}
+
+.merlin__content--steps li {
+    display: flex;
+    flex: 1 0 25%;
+    align-items: center;
+    position: relative;
+    margin-bottom: 0
+}
+
+.merlin__content--steps li:not(:last-child):after {
+    content: "";
+    display: inline-block;
+    width: 9px;
+    height: 9px;
+    position: absolute;
+    top: calc(50% - 4px);
+    right: 10px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4.811' height='8.121' viewBox='0 0 4.811 8.121'%3E%3Cpath id='Shape' d='M0,0,3,3,6,0' transform='translate(1.061 7.061) rotate(-90)' fill='none' stroke='%23687178' stroke-linecap='round' stroke-linejoin='round' stroke-miterlimit='10' stroke-width='1.5'/%3E%3C/svg%3E%0A");
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat
+}
+
+.merlin__content--steps li.active {
+    color: #4081ff
+}
+
+.merlin__content--steps li.active .step-number {
+    background-color: #4081ff;
+    color: #fff
+}
+
+.merlin__content--steps .step-number {
+    display: inline-flex;
+    width: 43px;
+    height: 43px;
+    border-radius: 25px;
+    margin-inline-end: 12px;
+    align-items: center;
+    justify-content: center;
+    background-color: #e8e8e8;
+    color: rgba(24, 25, 30, .37)
+}
+
+.merlin__drawer--install-plugins {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    font-size: 15px;
+    font-weight: 600
+}
+
+.merlin__drawer--install-plugins li {
+    width: 50%;
+    margin-bottom: 1.2em
+}
+
+.merlin__drawer--install-plugins li:hover label {
+    background-color: rgba(0, 0, 0, .055);
+    color: #000
+}
+
+.merlin__drawer--install-plugins label {
+    display: flex;
+    align-items: center;
+    padding: 1em;
+    border-radius: 3em;
+    background-color: #f7f8f8;
+    color: #000;
+    transition: all .3s
+}
+
+.merlin__drawer--install-plugins label span {
+    color: inherit !important
+}
+
+.merlin__drawer--install-plugins label i {
+    display: inline-flex;
+    order: -1;
+    width: 33px;
+    height: 33px;
+    flex: 0 0 auto;
+    border-color: #000;
+    align-items: center;
+    justify-content: center;
+    margin: 0 1em 0 0;
+    background-color: #000;
+    opacity: .22
+}
+
+.merlin__drawer--install-plugins label i:before {
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12.227' height='1.148' viewBox='0 0 12.227 1.148'%3E%3Cpath id='check_-_material' data-name='check - material' d='M-6.117-5H6.109v1.148H-6.117Z' transform='translate(6.117 5)' fill='%23fff'/%3E%3C/svg%3E%0A") !important
+}
+
+.merlin__drawer--install-plugins label i:after {
+    opacity: 0;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14.64' height='11.18' viewBox='0 0 14.64 11.18'%3E%3Cpath id='check_-_material' data-name='check - material' d='M7.5-3.52l8.82-8.84,1.18,1.18-10,10L2.86-5.82,4.02-7Z' transform='translate(-2.86 12.36)' fill='%23fff'/%3E%3C/svg%3E%0A") !important
+}
+
+.merlin__drawer--install-plugins label i:after, .merlin__drawer--install-plugins label i:before {
+    width: 100% !important;
+    height: 100% !important;
+    top: 0;
+    left: 0;
+    background-position: center !important;
+    background-size: 15px !important;
+    background-repeat: no-repeat !important;
+    transform: none !important;
+    transition: opacity .3s .1s
+}
+
+.merlin__drawer--install-plugins label:hover i {
+    border-color: #000;
+    background-color: #000
+}
+
+.merlin__drawer--install-plugins .checkbox:checked + label i {
+    opacity: 1;
+    border-color: #000;
+    background-color: #000
+}
+
+.merlin__drawer--install-plugins .checkbox:checked + label i:before {
+    opacity: 0
+}
+
+.merlin__drawer--install-plugins .checkbox:checked + label i:after {
+    opacity: 1
+}
+
+.merlin__content--content #lqd-demos .lqd-row {
+    padding: 0 15px;
+    margin: 0 -10px
+}
+
+.merlin__content--content #lqd-demos .lqd-col {
+    padding-left: 10px;
+    padding-right: 10px
+}
+
+.merlin__content--content .lqd-dsd-wrap {
+    padding: 0
+}
+
+.merlin__content--content .lqd-solid-wrap {
+    max-height: 50vh;
+    overflow-y: auto;
+    overflow-x: hidden
+}
+
+.merlin__content--content .lqd-dsd-demo-item {
+    padding: 0
+}
+
+.merlin__content--content .lqd-dsd-demo-item figure {
+    box-shadow: 0 14px 22px rgba(0, 0, 0, .1)
+}
+
+.merlin__body--ready .merlin__content__footer {
+    font-size: 16px;
+    font-weight: 400;
+    flex-direction: column
+}
+
+.merlin__body--ready .merlin__content__footer:before {
+    content: "";
+    display: inline-block;
+    width: 127px;
+    height: 127px;
+    border-radius: 100px;
+    box-shadow: 0 33px 50px rgba(0, 0, 0, .08);
+    margin: 0 auto 35px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='54.35' height='41.505' viewBox='0 0 54.35 41.505'%3E%3Cpath id='Path' d='M17.226,32.818,49.97,0,54.35,4.381,17.226,41.505,0,24.279,4.306,19.9Z' fill='%235acc9c'/%3E%3C/svg%3E%0A");
+    background-position: center;
+    background-size: 54px;
+    background-repeat: no-repeat
+}
+
+.merlin__body--ready .merlin__content__footer .merlin__button {
+    padding: 0;
+    background: 0 0
+}
+
+.merlin__body--ready .merlin__content__footer .merlin__button--knockout {
+    display: flex;
+    align-items: center;
+    margin-top: 1.5em
+}
+
+.merlin__body--ready .merlin__content__footer .merlin__button .chevron {
+    position: relative;
+    top: auto;
+    right: auto;
+    width: 20px;
+    height: 15px;
+    margin-inline-start: 5px
+}
+
+.merlin__body--ready .merlin__content__footer .merlin__button .chevron:after, .merlin__body--ready .merlin__content__footer .merlin__button .chevron:before {
+    top: 10px
+}
+
+.merlin__body--ready .merlin__content__footer .merlin__button:hover {
+    color: #000
+}
+
+.merlin__body--ready .merlin__content__footer .merlin__drawer {
+    margin-top: 1.5em
+}
+
+.merlin__body--ready .merlin__content__footer .merlin__drawer a {
+    color: #000;
+    text-decoration: none
+}
+
+.merlin__body--ready .merlin__content__footer .merlin__drawer a:hover {
+    text-decoration: underline
+}
+
+.merlin__body--ready.merlin__drawer--open .merlin__content__footer .merlin__button .chevron:after, .merlin__body--ready.merlin__drawer--open .merlin__content__footer .merlin__button .chevron:before {
+    top: 4px
+}

@@ -1,0 +1,12 @@
+.DS_Store
+.sass-cache
+.vscode
+desktop.ini
+node_modules
+npm-debug.log
+package
+.idea
+./*.DS_Store
+workspace.code-workspace
+/languages/saasiva.pot
+/assets/css/app.css.map

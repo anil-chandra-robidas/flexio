@@ -1,0 +1,60 @@
+.csf-section {
+  display: flex !important;
+  flex-wrap: wrap !important;
+}
+
+.csf-show-all .csf-section {
+  display: flex !important;
+}
+
+.csf-show-all .csf-section-title {
+  display: none !important;
+}
+
+.csf-metabox .csf-field {
+  padding: 20px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 10px !important;
+  width: 33.33% !important;
+  box-sizing: border-box !important;
+}
+
+.csf-field .csf-title,
+.csf-field .csf-fieldset,
+.csf-field-text input,
+.csf-sections .csf-section .csf-field-number .csf--wrap {
+  width: 100% !important;
+}
+
+.csf-field+.csf-field {
+  border-top: 0px solid #eee !important;
+}
+
+.csf-sections .csf-section input[type="text"],
+.csf-sections .csf-section input[type="password"],
+.csf-sections .csf-section input[type="date"],
+.csf-sections .csf-section input[type="datetime"],
+.csf-sections .csf-section input[type="month"],
+.csf-sections .csf-section input[type="week"],
+.csf-sections .csf-section input[type="number"],
+.csf-sections .csf-section input[type="search"],
+.csf-sections .csf-section input[type="email"],
+.csf-sections .csf-section input[type="tel"],
+.csf-sections .csf-section input[type="url"],
+.csf-sections .csf-section textarea,
+.csf-sections .csf-section select {
+  width: 100% !important;
+  height: 2.2143em !important;
+  border: 1px solid #8d96a0 !important;
+  box-shadow: none !important;
+  background-color: #fff !important;
+  color: #23282d !important;
+  outline: none !important;
+  -webkit-border-radius: 4px !important;
+  -ms-border-radius: 4px !important;
+  border-radius: 4px !important;
+  -webkit-box-sizing: border-box !important;
+  -ms-box-sizing: border-box !important;
+  box-sizing: border-box !important;
+}

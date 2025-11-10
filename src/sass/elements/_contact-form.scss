@@ -1,0 +1,159 @@
+@use "../variables-site/colors";
+
+.bc-form-boxed {
+    &__form {
+      display: flex;
+      flex-direction: column;
+    }
+  
+    &__group {
+      display: flex;
+      flex-direction: column;
+
+       &--half {
+        width: calc(50% - 0.5rem);
+      }
+  
+      &:not(:last-child) {
+        p {
+          margin-bottom: 0;
+        }
+      }
+    }
+
+    &__username {
+      display: flex;
+      gap: 24px;
+    }
+  
+    &__label {
+      color: colors.$color__text-secondary-4;
+      font-size: 16px;
+      font-weight: 400;
+      line-height: normal;
+      margin-bottom: 6px;
+    }
+  
+    &--textarea {
+      height: 100px;
+  
+      @media (max-width: 576px) {
+        height: 130px;
+      }
+    }
+  
+    &__group--checkbox {
+      margin-top: 6px;
+      margin-bottom: 32px;
+    }
+  
+    &__checkbox-label {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: colors.$color__text-secondary;
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 18px;
+    }
+  
+    &__checkbox {
+      width: 18px;
+      height: 18px;
+      accent-color: colors.$color__heading;
+      margin-bottom: 0;
+      margin-top: -2px;
+    }
+  
+    &__link {
+      color: colors.$color__heading;
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 18px;
+      text-decoration: underline !important;
+  
+      &:hover {
+        color: inherit;
+      }
+    }
+  
+    .elementor-align-icon-left {
+      margin-right: 12px;
+    }
+  
+    .bc-btn-content-wrapper {
+      i {
+        font-size: 20px;
+      }
+    }
+  
+    .bc-btn {
+      box-shadow: 12px 12px 36px 0px rgba(13, 87, 86, 0.40);
+  
+      @media (max-width: 576px) {
+        width: 100%;
+      }
+    }
+  }
+  
+
+
+  //singup 
+  .tc-signup-form {
+    &__label {
+      color: colors.$color__white;
+      font-size: 14px;
+      font-weight: 400;
+      line-height: normal;
+      opacity: 0.48;
+    }
+    &__input-wrapper {
+        display: flex;
+        align-items: center;
+        width: 100%;
+        position: relative;
+        p {
+          width: 100%;
+        }
+        }
+        &__button {
+           background: none;
+          border: none;
+          cursor: pointer;
+          position: absolute;
+          top: 10px;
+          right: 0;
+          padding: 0;
+        }
+        &__icon {
+          color: colors.$color__white;
+          font-size: 24px;
+        }
+  }
+
+  //Search Form
+
+  .bc-post-search {
+  &__form {
+    display: flex;
+    align-items: center;
+    border-radius: 6px;
+    padding: 0px 20px;
+    border: 1px solid colors.$color__nav;
+    background: colors.$color__white;
+    margin: 0 auto;
+  }
+
+  &__icon {
+    font-size: 20px;
+    color: colors.$color__theme-11;
+    margin-right: 0px;
+    line-height: 1;
+  }
+
+  &__input {
+    margin-bottom: 0 !important;
+    border: none !important;
+  }
+}
+

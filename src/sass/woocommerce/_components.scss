@@ -1,0 +1,142 @@
+///*=======================================
+//Breadcrumbs
+//=======================================*/
+//.woocommerce-breadcrumb {
+//    color: $heading-color;
+//    font-weight: 600;
+//    a {
+//        color: $secondary-color;
+//        &:hover {
+//            text-decoration: none;
+//            color: $primary-color;
+//        }
+//    }
+//}
+//
+///*=======================================
+//Pagination
+//=======================================*/
+//.woocommerce-pagination {
+//    margin-top: 5rem;
+//    ul {
+//        list-style: none;
+//        @include flex(row, center);
+//        li {
+//            margin: 0 1rem;
+//            span,
+//            a {
+//                @include typo(1.6rem, 1.5, 600);
+//                padding: 1.25rem;
+//                display: block;
+//                width: 5rem;
+//                height: 5rem;
+//                border-radius: 5px;
+//                text-align: center;
+//                background: $light-color;
+//            }
+//            span.current {
+//                color: $color__white;
+//                background: $secondary-color;
+//            }
+//            a {
+//                color: $text-color;
+//                text-decoration: none;
+//                &:hover {
+//                    color: $color__white;
+//                    background: $secondary-color;
+//                }
+//            }
+//        }
+//    }
+//}
+//
+//table {
+//    width: 100%;
+//    &.woocommerce-product-attributes {
+//        tbody {
+//            td, th {
+//                padding: 1.5rem;
+//            }
+//        }
+//    }
+//}
+//
+///*========================================
+//WooCommerce Notices
+//========================================*/
+//.woocommerce-notices-wrapper {
+//    .woo_c-message-group,
+//    .woocommerce-form-coupon-toggle {
+//        text-align: center;
+//        li {
+//            list-style: none;
+//        }
+//    }
+//    .message-box,
+//    .woocommerce-message,
+//    .woocommerce-info {
+//        background: rgba($color: $secondary-color, $alpha: 1);
+//        color: $color__white;
+//        padding: 1rem;
+//        border-radius: 5px;
+//        margin-bottom: 25px;
+//        text-align: center;
+//        a {
+//            text-decoration: none;
+//            padding: 0 1rem;
+//            @include typo(1.6rem, 1);
+//            color: $color__white;
+//            @include transition;
+//            &:hover,
+//            &:focus {
+//                color: $color__white;
+//                outline: 0;
+//            }
+//        }
+//        i {
+//            cursor: pointer;
+//            margin-left: 1rem;
+//            position: relative;
+//            vertical-align: center;
+//            top: 5px;
+//        }
+//    }
+//}
+//
+//input[type=text],
+//input[type=email],
+//select,
+//option {
+//    &:focus {
+//        outline: 0;
+//        box-shadow: none;
+//    }
+//}
+//
+//.woocommerce-error {
+//    margin-left: 0 !important;
+//    text-align: center;
+//    li {
+//        list-style: none;
+//    }
+//    .message-box {
+//        background: #cf004d;
+//        color: $color__white;
+//        padding: 1rem;
+//        border-radius: 5px;
+//        margin-bottom: 25px;
+//    }
+//}
+//.checkout_coupon {
+//    margin-left: 0 !important;
+//    &.woocommerce-form-coupon {
+//        input[type=text] {
+//            @extend %input-style;
+//            padding: 1.5rem !important;
+//        }
+//        .button {
+//            @include typo(1.4rem, 1);
+//            @include button(1.5rem 2rem);
+//        }
+//    }
+//}

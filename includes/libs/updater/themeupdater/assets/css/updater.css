@@ -1,0 +1,155 @@
+.upgrade-title {
+    font-size: 21px;
+}
+
+.bc-updater-summery {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.width-30 {
+    width: 30%;
+}
+
+.width-70 {
+    width: 70%;
+}
+
+.version-item.skip-version {
+    display: none !important;
+}
+
+.bc-updater-summery-left {
+    margin-right: 10px;
+    text-align: center;
+}
+
+.wp-core-ui .bc-updater-summery .button-primary {
+    background: #accfeb !important;
+    border-color: #63b6f9 !important;
+    color: #444444 !important;
+}
+
+.panel_s {
+    background-color: none;
+    border: none;
+    -webkit-box-shadow: 0px 1px 15px 1px rgba(90, 90, 90, 0.08);
+    box-shadow: 0px 1px 15px 1px rgba(90, 90, 90, 0.08);
+    margin-bottom: 25px;
+}
+
+.panel_s .panel-body {
+    background: #fff;
+    border: 1px solid #dce1ef;
+    border-radius: 4px;
+    padding: 20px;
+    position: relative;
+}
+
+.panel_s {
+    background-color: none;
+    border: none;
+    -webkit-box-shadow: 0px 1px 15px 1px rgba(90, 90, 90, 0.08);
+    box-shadow: 0px 1px 15px 1px rgba(90, 90, 90, 0.08);
+    margin-bottom: 25px;
+}
+
+.panel_s>.panel-footer {
+    background: #f7f9fa;
+    border: 1px solid #dce1ef;
+    border-top: none;
+    color: inherit;
+    font-size: 90%;
+    padding: 10px 15px;
+}
+
+table.table {
+    width: 100%;
+}
+
+.themepanel-content .table thead tr th:first-child {
+    border-left: 1px solid #dcdcdc;
+}
+
+.themepanel-content .table>thead>tr>th {
+    padding: 10px;
+    vertical-align: middle;
+    color: #2d2d2d;
+    font-weight: 400;
+    border-top: 1px solid #f0f0f0 !important;
+    border-left: 0;
+    border-right: 1px solid #f0f0f0;
+    border-bottom: 0;
+}
+
+.themepanel-content .table thead .sorting:after,
+.themepanel-content .table thead .sorting_asc:after,
+.themepanel-content .table thead .sorting_asc_disabled:after,
+.themepanel-content .table thead .sorting_desc:after,
+.themepanel-content .table thead .sorting_desc_disabled:after {
+    bottom: 12px;
+}
+
+.themepanel-content .table thead .sorting:after {
+    opacity: 0.05;
+}
+
+.themepanel-content .table thead tr th:first-child {
+    border-left: 1px solid #dcdcdc;
+}
+
+.themepanel-content .table thead tr th:last-child {
+    border-right: 1px solid #dcdcdc;
+}
+
+.themepanel-content .table>thead>tr>th {
+    border-bottom: 0px;
+    vertical-align: middle;
+    color: #2d2d2d;
+    font-weight: 400;
+}
+
+.themepanel-content .table>tbody>tr>td,
+.themepanel-content .table>tfoot>tr>td {
+    padding: 10px 10px 5px 10px;
+}
+
+.themepanel-content .table>tbody>tr>td,
+.themepanel-content .table>tbody>tr>th,
+.themepanel-content .table>tfoot>tr>td,
+.themepanel-content .table>tfoot>tr>th,
+.themepanel-content .table>thead>tr>td,
+.themepanel-content .table>thead>tr>th {
+    border-top: 1px solid #e9ebef;
+}
+
+.themepanel-content .table>thead:first-child>tr:first-child>th,
+table thead tr>th {
+    color: #4e75ad;
+    background: #f6f8fa;
+    vertical-align: middle;
+    border-bottom: 1px solid;
+    border-color: #e9ebef !important;
+    font-size: 13px;
+    padding-top: 9px;
+    padding-bottom: 8px;
+}
+
+.themepanel-content .table tbody tr:first-child td {
+    border-top: 0;
+}
+
+@media (max-width: 767px) {
+    .bc-updater-summery {
+        display: block;
+    }
+
+    .bc-updater-summery-left.width-30 {
+        width: 100%;
+    }
+
+    .bc-updater-summery-details.width-70 {
+        width: 100%;
+    }
+}
