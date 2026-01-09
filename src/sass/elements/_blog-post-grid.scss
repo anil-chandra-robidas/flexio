@@ -1215,7 +1215,6 @@ nav.post-pagination {
     margin-bottom: 80px;
   }
   .sva-post-filter__list li a {
-    font-family: Montserrat;
     font-size: 16px;
     font-weight: 500;
     line-height: normal;
@@ -1223,6 +1222,9 @@ nav.post-pagination {
     padding: 12px 24px;
     border-radius: 100px;
     display: block;
+    @media (max-width: 576px) {
+      padding: 10px 16px;
+    }
   }
 
   .sva-post-filter__list li a:active,
@@ -1284,4 +1286,65 @@ nav.post-pagination {
 .sva-posts-items.post-list .sva-post-item__content {
   flex: 0 0 50%;
   padding: 24px 40px !important;
+}
+
+@media (max-width: 767px) {
+  .sva-post-filter__list {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+    padding-right: 40px;
+  }
+
+  .sva-post-filter__list::-webkit-scrollbar {
+    display: none;
+  }
+
+  .sva-post-filter__list li {
+    flex: 0 0 auto;
+    white-space: nowrap;
+  }
+}
+
+/* ARROW */
+.sva-filter-arrow {
+  width: 48px;
+  height: 48px;
+  border: none;
+  background-color: #5cff5c;
+  font-size: 22px;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: transform 0.25s ease;
+  display: none;
+}
+
+.sva-filter-arrow i {
+  transition: transform 0.35s ease-in-out;
+}
+.sva-filter-arrow.is-left i {
+  transform: rotate(180deg);
+}
+
+.sva-post-filter {
+  position: relative;
+}
+
+@media (max-width: 576px) {
+  .sva-filter-arrow {
+    position: absolute;
+    top: 0;
+    right: 0;
+    padding: 16px;
+    color: #000;
+    width: 56px;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    border-radius: 0 27px 27px 0;
+  }
 }
