@@ -38,7 +38,7 @@ CSF::createSection($prefix, array(
 			'type'    => 'subheading',
 			'content' => esc_html__('Page Layout', '_themename'),
 		),
-		
+
 
 		// A text field
 		array(

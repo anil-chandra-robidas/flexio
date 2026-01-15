@@ -55,24 +55,28 @@
 	}
 }
 
-.sidebar .widget {
-	.wc-block-product-categories-list {
+.sidebar {
+	.widget {
+		.wc-block-product-categories-list {
 
-		.wc-block-product-categories-list-item {
-			a {
+			.wc-block-product-categories-list-item {
+				a {
+					display: inline-block;
+				}
+			}
+
+			.wc-block-product-categories-list-item-count {
 				display: inline-block;
+				margin-left: 10px;
+			}
+
+			ul.wc-block-product-categories-list {
+				margin-left: 15px;
+				margin-top: 10px;
 			}
 		}
+		
 
-		.wc-block-product-categories-list-item-count {
-			display: inline-block;
-			margin-left: 10px;
-		}
-
-		ul.wc-block-product-categories-list {
-			margin-left: 15px;
-			margin-top: 10px;
-		}
 	}
 }
 
