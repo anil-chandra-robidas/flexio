@@ -29,18 +29,18 @@
 }
 
 .woocommerce-products-header {
-	display: flex;
-	justify-content: space-between;
-	align-items: center;
-	margin-bottom: 67px;
+	//display: flex;
+	//justify-content: space-between;
+	//align-items: center;
+	//margin-bottom: 67px;
 
-	@media(max-width: 767px) {
-		flex-direction: column;
-		margin-bottom: 24px;
-		gap: 27px;
-		align-items: flex-end;
-
-	}
+	//@media(max-width: 767px) {
+	//	flex-direction: column;
+	//	margin-bottom: 24px;
+	//	gap: 27px;
+	//	align-items: flex-end;
+	//
+	//}
 
 	.woocommerce-ordering {
 		margin-bottom: 0;

@@ -1,5 +1,4 @@
 <?php
-
 /**
  * The Template for displaying product archives, including the main shop page which is a post type archive
  *
@@ -11,96 +10,94 @@
  * happen. When this occurs the version of the template file will be bumped and
  * the readme will list any important changes.
  *
- * @see https://woocommerce.com/document/template-structure/
+ * @see https://woo.com/document/template-structure/
  * @package WooCommerce\Templates
  * @version 8.6.0
  */
 
-defined('ABSPATH') || exit;
-
-get_header('shop');
+defined( 'ABSPATH' ) || exit;
 
 
-/**
- * Hook: woocommerce_before_main_content.
- *
- * @hooked woocommerce_output_content_wrapper - 10 (outputs opening divs for the content)
- * @hooked woocommerce_breadcrumb - 20
- * @hooked WC_Structured_Data::generate_website_data() - 30
- */
-do_action('woocommerce_before_main_content');
-$shop_heading_classes = 'bc-product-heading--' . _themename_option('product_style');
-echo '<div class="woocommerce-products-header ' . esc_attr($shop_heading_classes) . '">';
-/**
- * Hook: woocommerce_shop_loop_header.
- *
- * @since 8.6.0
- *
- * @hooked woocommerce_product_taxonomy_archive_header - 10
- */
-do_action('woocommerce_shop_loop_header');
+$layout = _themename_option('archive_sidebar_layout');
 
 
+$sidebar   = _ThemeName_Theme_Helper::render_sidebars( 'shop' );
+$row_class = $sidebar['row_class'];
+$column    = $sidebar['column'];
 
-echo '</div>';
+//var_dump($sidebar);
 
-if (woocommerce_product_loop()) {
+get_header( 'shop' );
+do_action( 'woocommerce_before_main_content' );
 
-	/**
-	 * Hook: woocommerce_before_shop_loop.
-	 *
-	 * @hooked woocommerce_output_all_notices - 10
-	 * @hooked woocommerce_result_count - 20
-	 * @hooked woocommerce_catalog_ordering - 30
-	 */
-	do_action('woocommerce_before_shop_loop');
+$banner_promo_image = _themename_option('wc-archive-banner-image');
 
-	woocommerce_product_loop_start();
+//$archive_sidebar_layout = _themename_option('archive_sidebar_layout');
 
-	if (wc_get_loop_prop('total')) {
-		while (have_posts()) {
-			the_post();
+?>
 
-			/**
-			 * Hook: woocommerce_shop_loop.
-			 */
-			do_action('woocommerce_shop_loop');
+	<header class="woocommerce-products-header">
+		<?php if ( apply_filters( 'woocommerce_show_page_title', true ) ) : ?>
+			<h1 class="woocommerce-products-header__title page-title"><?php woocommerce_page_title(); ?></h1>
+		<?php endif; ?>
 
-			wc_get_template_part('content', 'product');
-		}
-	}
+		<?php
+		/**
+		 * Hook: woocommerce_archive_description.
+		 *
+		 * @hooked woocommerce_taxonomy_archive_description - 10
+		 * @hooked woocommerce_product_archive_description - 10
+		 */
+		do_action( 'woocommerce_archive_description' );
+		?>
+	</header>
 
-	woocommerce_product_loop_end();
+	<section class="dmt-product-archive">
+		<div class="container">
+			<div class="row main-archive-product <?php echo apply_filters( 'saasiva_shop_row_class', $row_class ); ?>">
 
-	/**
-	 * Hook: woocommerce_after_shop_loop.
-	 *
-	 * @hooked woocommerce_pagination - 10
-	 */
-	do_action('woocommerce_after_shop_loop');
-} else {
-	/**
-	 * Hook: woocommerce_no_products_found.
-	 *
-	 * @hooked wc_no_products_found - 10
-	 */
-	do_action('woocommerce_no_products_found');
-}
+				<div class="col-lg-<?php echo apply_filters( 'saasiva_column_class', $column ); ?>">
+
+						<?php if ( woocommerce_product_loop() ) { ?>
+
+							<div class="dmt-product-archive-header">
+								<?php
+								/**
+								 * Hook: woocommerce_before_shop_loop.
+								 *
+								 * @hooked woocommerce_output_all_notices - 10
+								 * @hooked woocommerce_result_count - 20
+								 * @hooked woocommerce_catalog_ordering - 30
+								 */
+								do_action( 'woocommerce_before_shop_loop' );
+								?>
+							</div>
+
+							<?php
+							do_action( 'dmt_woocommerce_product_filter_result');
+						}
+
+						woocommerce_product_loop_start(); ?>
+
+						<?php while ( have_posts() ) : the_post(); ?>
+							<?php wc_get_template_part( 'content', 'product' ); ?>
+						<?php endwhile; ?>
+
+						<?php woocommerce_product_loop_end(); ?>
+
+						<div class="dmt-top-bar bottom text-center">
+							<?php do_action( 'woocommerce_after_shop_loop' ); ?>
+						</div>
+
+					</div>
 
 
+						<?php echo ( isset( $sidebar['content'] ) && ! empty( $sidebar['content'] ) ) ? $sidebar['content'] : ''; ?>
 
-/**
- * Hook: woocommerce_after_main_content.
- *
- * @hooked woocommerce_output_content_wrapper_end - 10 (outputs closing divs for the content)
- */
-do_action('woocommerce_after_main_content');
+				</div>
+			</div>
+	</section>
 
-/**
- * Hook: woocommerce_sidebar.
- *
- * @hooked woocommerce_get_sidebar - 10
- */
-do_action('woocommerce_sidebar');
-
-get_footer('shop');
+<?php
+do_action( 'woocommerce_after_main_content' );
+get_footer( 'shop' );

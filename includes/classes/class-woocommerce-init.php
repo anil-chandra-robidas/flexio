@@ -47,7 +47,7 @@ if (!class_exists('WooCommerce_Initialize')) {
 			add_filter('woocommerce_add_to_cart_fragments', array($this, 'update_cart_count_fragment'));
 
 			// Hide Sidebar on product pages and archive pages
-			add_action('woocommerce_before_main_content', array($this, 'maybe_remove_sidebar'), 5);
+//			add_action('woocommerce_before_main_content', array($this, 'maybe_remove_sidebar'), 5);
 
 
 			// Breadcrumbs Remove
@@ -110,14 +110,14 @@ if (!class_exists('WooCommerce_Initialize')) {
 			}
 
             // Add Banner Image in Shop page after page title
-            add_action('woocommerce_before_shop_loop', function () {
+            add_action('woocommerce_archive_description', function () {
                 $banner_image = _themename_option('wc-archive-banner-image');
-                if (!empty($banner_image)) {
+                if (!empty($banner_image['url'])) {
                     echo '<div class="tc-shop-page-banner">';
                     echo '<img src="' . esc_url($banner_image['url']) . '" alt="' . esc_attr($banner_image['alt']) . '">';
                     echo '</div>';
                 }
-            });
+            }, 100);
 		}
 
 		/**

@@ -39,6 +39,19 @@ CSF::createSection($prefix, array(
 			'content' => esc_html__('Page Layout', '_themename'),
 		),
 
+		array(
+			'id'=>'archive_sidebar_layout',
+			'type' => 'button_set',
+			'class' => 'button_layout_shop',
+			'title' => esc_html__('Layout Shop Page', 'gmart'),
+			'options' => array(
+				'sidebar' => esc_html__('Sidebar', 'gmart'),
+				'filter_drawer' => esc_html__('Filter Drawer', 'gmart'),
+				'filter_dropdown' => esc_html__('Filter Dropdown', 'gmart'),
+			),
+			'default' => 'sidebar',
+		),
+
 		// A text field
 		array(
 			'id'      => 'shop_sidebar_layout',
@@ -51,8 +64,10 @@ CSF::createSection($prefix, array(
 				'right'      => CONSTANT_IMAGES . '/layout/right-sidebar.png',
 			),
 			'default' => 'no-sidebar',
-			'dependency' => array('archive_sidebar_layout', '==', 'sidebar'),
+//			'dependency' => array('archive_sidebar_layout', '==', 'sidebar'),
 		),
+
+
 
 		array(
 			'id'       => 'shop_column',

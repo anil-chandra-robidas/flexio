@@ -149,14 +149,26 @@ if (!class_exists('_ThemeName_Theme_Helper')) {
 				$sidebar = '';
 			}
 
-			if (is_singular('product')) {
-				$sidebar = '';
-			}
+            if ( class_exists( 'WooCommerce' ) ) {
+                if ( is_cart() || is_checkout() || is_single( 'product' ) ) {
+                    $sidebar = '';
+                }
+            }
+
+            if ( CONSTANT_WOOCOMMERCE_IS_ACTIVE && (is_shop() || is_product_category() || is_product_tag() || (is_tax() && is_woocommerce() ) )) {
+                $sidebar = 'shop_products';
+            }
+
+            if ( is_single() ) {
+                if ( function_exists( 'is_product' ) && is_product() ) {
+                    $sidebar = '';
+                }
+            }
 
 			// Woocommerce product single page sidebar with check Woocommerce plugin active
-			if ((function_exists('is_product') && is_product()) && (class_exists('WooCommerce'))) {
-				$sidebar = '';
-			}
+//			if ((function_exists('is_product') && is_product()) && (class_exists('WooCommerce'))) {
+//				$sidebar = '';
+//			}
 
 
 			if (!is_active_sidebar($sidebar)) {
