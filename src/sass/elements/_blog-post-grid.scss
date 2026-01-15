@@ -1222,9 +1222,6 @@ nav.post-pagination {
     padding: 12px 24px;
     border-radius: 100px;
     display: block;
-    @media (max-width: 1024px) {
-      padding: 10px 16px;
-    }
   }
 
   .sva-post-filter__list li a:active,
@@ -1335,16 +1332,13 @@ nav.post-pagination {
   top: 0;
   right: 0;
   color: #000;
-  width: 60px;
-  height: 60px;
+  width: 61px;
+  height: 61px;
   display: flex;
   align-items: center;
   justify-content: center;
   font-size: 16px;
   border-radius: 0 27px 27px 0;
   z-index: 1;
-  @media (max-width: 1024px) {
-    width: 56px;
-    height: 56px;
-  }
+  cursor: pointer;
 }
